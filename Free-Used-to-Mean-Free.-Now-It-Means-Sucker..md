@@ -15,1130 +15,6 @@ href="file:///C:/Users/Asus/AppData/Local/Temp/msohtmlclip1/01/clip_filelist.xml
 href="file:///C:/Users/Asus/AppData/Local/Temp/msohtmlclip1/01/clip_themedata.thmx">
 <link rel=colorSchemeMapping
 href="file:///C:/Users/Asus/AppData/Local/Temp/msohtmlclip1/01/clip_colorschememapping.xml">
-<!--[if gte mso 9]><xml>
- <w:WordDocument>
-  <w:View>Normal</w:View>
-  <w:Zoom>0</w:Zoom>
-  <w:TrackMoves/>
-  <w:TrackFormatting/>
-  <w:PunctuationKerning/>
-  <w:ValidateAgainstSchemas/>
-  <w:SaveIfXMLInvalid>false</w:SaveIfXMLInvalid>
-  <w:IgnoreMixedContent>false</w:IgnoreMixedContent>
-  <w:AlwaysShowPlaceholderText>false</w:AlwaysShowPlaceholderText>
-  <w:DoNotPromoteQF/>
-  <w:LidThemeOther>EN-US</w:LidThemeOther>
-  <w:LidThemeAsian>X-NONE</w:LidThemeAsian>
-  <w:LidThemeComplexScript>X-NONE</w:LidThemeComplexScript>
-  <w:Compatibility>
-   <w:BreakWrappedTables/>
-   <w:SnapToGridInCell/>
-   <w:WrapTextWithPunct/>
-   <w:UseAsianBreakRules/>
-   <w:DontGrowAutofit/>
-   <w:SplitPgBreakAndParaMark/>
-   <w:EnableOpenTypeKerning/>
-   <w:DontFlipMirrorIndents/>
-   <w:OverrideTableStyleHps/>
-  </w:Compatibility>
-  <w:DoNotOptimizeForBrowser/>
-  <m:mathPr>
-   <m:mathFont m:val="Cambria Math"/>
-   <m:brkBin m:val="before"/>
-   <m:brkBinSub m:val="&#45;-"/>
-   <m:smallFrac m:val="off"/>
-   <m:dispDef/>
-   <m:lMargin m:val="0"/>
-   <m:rMargin m:val="0"/>
-   <m:defJc m:val="centerGroup"/>
-   <m:wrapIndent m:val="1440"/>
-   <m:intLim m:val="subSup"/>
-   <m:naryLim m:val="undOvr"/>
-  </m:mathPr></w:WordDocument>
-</xml><![endif]--><!--[if gte mso 9]><xml>
- <w:LatentStyles DefLockedState="false" DefUnhideWhenUsed="false"
-  DefSemiHidden="false" DefQFormat="false" DefPriority="99"
-  LatentStyleCount="376">
-  <w:LsdException Locked="false" Priority="0" QFormat="true" Name="Normal"/>
-  <w:LsdException Locked="false" Priority="9" QFormat="true" Name="heading 1"/>
-  <w:LsdException Locked="false" Priority="9" SemiHidden="true"
-   UnhideWhenUsed="true" QFormat="true" Name="heading 2"/>
-  <w:LsdException Locked="false" Priority="9" SemiHidden="true"
-   UnhideWhenUsed="true" QFormat="true" Name="heading 3"/>
-  <w:LsdException Locked="false" Priority="9" SemiHidden="true"
-   UnhideWhenUsed="true" QFormat="true" Name="heading 4"/>
-  <w:LsdException Locked="false" Priority="9" SemiHidden="true"
-   UnhideWhenUsed="true" QFormat="true" Name="heading 5"/>
-  <w:LsdException Locked="false" Priority="9" SemiHidden="true"
-   UnhideWhenUsed="true" QFormat="true" Name="heading 6"/>
-  <w:LsdException Locked="false" Priority="9" SemiHidden="true"
-   UnhideWhenUsed="true" QFormat="true" Name="heading 7"/>
-  <w:LsdException Locked="false" Priority="9" SemiHidden="true"
-   UnhideWhenUsed="true" QFormat="true" Name="heading 8"/>
-  <w:LsdException Locked="false" Priority="9" SemiHidden="true"
-   UnhideWhenUsed="true" QFormat="true" Name="heading 9"/>
-  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
-   Name="index 1"/>
-  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
-   Name="index 2"/>
-  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
-   Name="index 3"/>
-  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
-   Name="index 4"/>
-  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
-   Name="index 5"/>
-  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
-   Name="index 6"/>
-  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
-   Name="index 7"/>
-  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
-   Name="index 8"/>
-  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
-   Name="index 9"/>
-  <w:LsdException Locked="false" Priority="39" SemiHidden="true"
-   UnhideWhenUsed="true" Name="toc 1"/>
-  <w:LsdException Locked="false" Priority="39" SemiHidden="true"
-   UnhideWhenUsed="true" Name="toc 2"/>
-  <w:LsdException Locked="false" Priority="39" SemiHidden="true"
-   UnhideWhenUsed="true" Name="toc 3"/>
-  <w:LsdException Locked="false" Priority="39" SemiHidden="true"
-   UnhideWhenUsed="true" Name="toc 4"/>
-  <w:LsdException Locked="false" Priority="39" SemiHidden="true"
-   UnhideWhenUsed="true" Name="toc 5"/>
-  <w:LsdException Locked="false" Priority="39" SemiHidden="true"
-   UnhideWhenUsed="true" Name="toc 6"/>
-  <w:LsdException Locked="false" Priority="39" SemiHidden="true"
-   UnhideWhenUsed="true" Name="toc 7"/>
-  <w:LsdException Locked="false" Priority="39" SemiHidden="true"
-   UnhideWhenUsed="true" Name="toc 8"/>
-  <w:LsdException Locked="false" Priority="39" SemiHidden="true"
-   UnhideWhenUsed="true" Name="toc 9"/>
-  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
-   Name="Normal Indent"/>
-  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
-   Name="footnote text"/>
-  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
-   Name="annotation text"/>
-  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
-   Name="header"/>
-  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
-   Name="footer"/>
-  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
-   Name="index heading"/>
-  <w:LsdException Locked="false" Priority="35" SemiHidden="true"
-   UnhideWhenUsed="true" QFormat="true" Name="caption"/>
-  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
-   Name="table of figures"/>
-  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
-   Name="envelope address"/>
-  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
-   Name="envelope return"/>
-  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
-   Name="footnote reference"/>
-  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
-   Name="annotation reference"/>
-  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
-   Name="line number"/>
-  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
-   Name="page number"/>
-  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
-   Name="endnote reference"/>
-  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
-   Name="endnote text"/>
-  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
-   Name="table of authorities"/>
-  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
-   Name="macro"/>
-  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
-   Name="toa heading"/>
-  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
-   Name="List"/>
-  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
-   Name="List Bullet"/>
-  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
-   Name="List Number"/>
-  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
-   Name="List 2"/>
-  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
-   Name="List 3"/>
-  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
-   Name="List 4"/>
-  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
-   Name="List 5"/>
-  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
-   Name="List Bullet 2"/>
-  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
-   Name="List Bullet 3"/>
-  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
-   Name="List Bullet 4"/>
-  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
-   Name="List Bullet 5"/>
-  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
-   Name="List Number 2"/>
-  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
-   Name="List Number 3"/>
-  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
-   Name="List Number 4"/>
-  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
-   Name="List Number 5"/>
-  <w:LsdException Locked="false" Priority="10" QFormat="true" Name="Title"/>
-  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
-   Name="Closing"/>
-  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
-   Name="Signature"/>
-  <w:LsdException Locked="false" Priority="1" SemiHidden="true"
-   UnhideWhenUsed="true" Name="Default Paragraph Font"/>
-  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
-   Name="Body Text"/>
-  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
-   Name="Body Text Indent"/>
-  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
-   Name="List Continue"/>
-  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
-   Name="List Continue 2"/>
-  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
-   Name="List Continue 3"/>
-  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
-   Name="List Continue 4"/>
-  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
-   Name="List Continue 5"/>
-  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
-   Name="Message Header"/>
-  <w:LsdException Locked="false" Priority="11" QFormat="true" Name="Subtitle"/>
-  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
-   Name="Salutation"/>
-  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
-   Name="Date"/>
-  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
-   Name="Body Text First Indent"/>
-  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
-   Name="Body Text First Indent 2"/>
-  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
-   Name="Note Heading"/>
-  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
-   Name="Body Text 2"/>
-  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
-   Name="Body Text 3"/>
-  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
-   Name="Body Text Indent 2"/>
-  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
-   Name="Body Text Indent 3"/>
-  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
-   Name="Block Text"/>
-  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
-   Name="Hyperlink"/>
-  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
-   Name="FollowedHyperlink"/>
-  <w:LsdException Locked="false" Priority="22" QFormat="true" Name="Strong"/>
-  <w:LsdException Locked="false" Priority="20" QFormat="true" Name="Emphasis"/>
-  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
-   Name="Document Map"/>
-  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
-   Name="Plain Text"/>
-  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
-   Name="E-mail Signature"/>
-  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
-   Name="HTML Top of Form"/>
-  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
-   Name="HTML Bottom of Form"/>
-  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
-   Name="Normal (Web)"/>
-  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
-   Name="HTML Acronym"/>
-  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
-   Name="HTML Address"/>
-  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
-   Name="HTML Cite"/>
-  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
-   Name="HTML Code"/>
-  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
-   Name="HTML Definition"/>
-  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
-   Name="HTML Keyboard"/>
-  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
-   Name="HTML Preformatted"/>
-  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
-   Name="HTML Sample"/>
-  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
-   Name="HTML Typewriter"/>
-  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
-   Name="HTML Variable"/>
-  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
-   Name="Normal Table"/>
-  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
-   Name="annotation subject"/>
-  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
-   Name="No List"/>
-  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
-   Name="Outline List 1"/>
-  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
-   Name="Outline List 2"/>
-  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
-   Name="Outline List 3"/>
-  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
-   Name="Table Simple 1"/>
-  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
-   Name="Table Simple 2"/>
-  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
-   Name="Table Simple 3"/>
-  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
-   Name="Table Classic 1"/>
-  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
-   Name="Table Classic 2"/>
-  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
-   Name="Table Classic 3"/>
-  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
-   Name="Table Classic 4"/>
-  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
-   Name="Table Colorful 1"/>
-  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
-   Name="Table Colorful 2"/>
-  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
-   Name="Table Colorful 3"/>
-  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
-   Name="Table Columns 1"/>
-  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
-   Name="Table Columns 2"/>
-  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
-   Name="Table Columns 3"/>
-  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
-   Name="Table Columns 4"/>
-  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
-   Name="Table Columns 5"/>
-  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
-   Name="Table Grid 1"/>
-  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
-   Name="Table Grid 2"/>
-  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
-   Name="Table Grid 3"/>
-  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
-   Name="Table Grid 4"/>
-  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
-   Name="Table Grid 5"/>
-  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
-   Name="Table Grid 6"/>
-  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
-   Name="Table Grid 7"/>
-  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
-   Name="Table Grid 8"/>
-  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
-   Name="Table List 1"/>
-  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
-   Name="Table List 2"/>
-  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
-   Name="Table List 3"/>
-  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
-   Name="Table List 4"/>
-  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
-   Name="Table List 5"/>
-  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
-   Name="Table List 6"/>
-  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
-   Name="Table List 7"/>
-  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
-   Name="Table List 8"/>
-  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
-   Name="Table 3D effects 1"/>
-  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
-   Name="Table 3D effects 2"/>
-  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
-   Name="Table 3D effects 3"/>
-  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
-   Name="Table Contemporary"/>
-  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
-   Name="Table Elegant"/>
-  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
-   Name="Table Professional"/>
-  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
-   Name="Table Subtle 1"/>
-  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
-   Name="Table Subtle 2"/>
-  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
-   Name="Table Web 1"/>
-  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
-   Name="Table Web 2"/>
-  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
-   Name="Table Web 3"/>
-  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
-   Name="Balloon Text"/>
-  <w:LsdException Locked="false" Priority="39" Name="Table Grid"/>
-  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
-   Name="Table Theme"/>
-  <w:LsdException Locked="false" SemiHidden="true" Name="Placeholder Text"/>
-  <w:LsdException Locked="false" Priority="1" QFormat="true" Name="No Spacing"/>
-  <w:LsdException Locked="false" Priority="60" Name="Light Shading"/>
-  <w:LsdException Locked="false" Priority="61" Name="Light List"/>
-  <w:LsdException Locked="false" Priority="62" Name="Light Grid"/>
-  <w:LsdException Locked="false" Priority="63" Name="Medium Shading 1"/>
-  <w:LsdException Locked="false" Priority="64" Name="Medium Shading 2"/>
-  <w:LsdException Locked="false" Priority="65" Name="Medium List 1"/>
-  <w:LsdException Locked="false" Priority="66" Name="Medium List 2"/>
-  <w:LsdException Locked="false" Priority="67" Name="Medium Grid 1"/>
-  <w:LsdException Locked="false" Priority="68" Name="Medium Grid 2"/>
-  <w:LsdException Locked="false" Priority="69" Name="Medium Grid 3"/>
-  <w:LsdException Locked="false" Priority="70" Name="Dark List"/>
-  <w:LsdException Locked="false" Priority="71" Name="Colorful Shading"/>
-  <w:LsdException Locked="false" Priority="72" Name="Colorful List"/>
-  <w:LsdException Locked="false" Priority="73" Name="Colorful Grid"/>
-  <w:LsdException Locked="false" Priority="60" Name="Light Shading Accent 1"/>
-  <w:LsdException Locked="false" Priority="61" Name="Light List Accent 1"/>
-  <w:LsdException Locked="false" Priority="62" Name="Light Grid Accent 1"/>
-  <w:LsdException Locked="false" Priority="63" Name="Medium Shading 1 Accent 1"/>
-  <w:LsdException Locked="false" Priority="64" Name="Medium Shading 2 Accent 1"/>
-  <w:LsdException Locked="false" Priority="65" Name="Medium List 1 Accent 1"/>
-  <w:LsdException Locked="false" SemiHidden="true" Name="Revision"/>
-  <w:LsdException Locked="false" Priority="34" QFormat="true"
-   Name="List Paragraph"/>
-  <w:LsdException Locked="false" Priority="29" QFormat="true" Name="Quote"/>
-  <w:LsdException Locked="false" Priority="30" QFormat="true"
-   Name="Intense Quote"/>
-  <w:LsdException Locked="false" Priority="66" Name="Medium List 2 Accent 1"/>
-  <w:LsdException Locked="false" Priority="67" Name="Medium Grid 1 Accent 1"/>
-  <w:LsdException Locked="false" Priority="68" Name="Medium Grid 2 Accent 1"/>
-  <w:LsdException Locked="false" Priority="69" Name="Medium Grid 3 Accent 1"/>
-  <w:LsdException Locked="false" Priority="70" Name="Dark List Accent 1"/>
-  <w:LsdException Locked="false" Priority="71" Name="Colorful Shading Accent 1"/>
-  <w:LsdException Locked="false" Priority="72" Name="Colorful List Accent 1"/>
-  <w:LsdException Locked="false" Priority="73" Name="Colorful Grid Accent 1"/>
-  <w:LsdException Locked="false" Priority="60" Name="Light Shading Accent 2"/>
-  <w:LsdException Locked="false" Priority="61" Name="Light List Accent 2"/>
-  <w:LsdException Locked="false" Priority="62" Name="Light Grid Accent 2"/>
-  <w:LsdException Locked="false" Priority="63" Name="Medium Shading 1 Accent 2"/>
-  <w:LsdException Locked="false" Priority="64" Name="Medium Shading 2 Accent 2"/>
-  <w:LsdException Locked="false" Priority="65" Name="Medium List 1 Accent 2"/>
-  <w:LsdException Locked="false" Priority="66" Name="Medium List 2 Accent 2"/>
-  <w:LsdException Locked="false" Priority="67" Name="Medium Grid 1 Accent 2"/>
-  <w:LsdException Locked="false" Priority="68" Name="Medium Grid 2 Accent 2"/>
-  <w:LsdException Locked="false" Priority="69" Name="Medium Grid 3 Accent 2"/>
-  <w:LsdException Locked="false" Priority="70" Name="Dark List Accent 2"/>
-  <w:LsdException Locked="false" Priority="71" Name="Colorful Shading Accent 2"/>
-  <w:LsdException Locked="false" Priority="72" Name="Colorful List Accent 2"/>
-  <w:LsdException Locked="false" Priority="73" Name="Colorful Grid Accent 2"/>
-  <w:LsdException Locked="false" Priority="60" Name="Light Shading Accent 3"/>
-  <w:LsdException Locked="false" Priority="61" Name="Light List Accent 3"/>
-  <w:LsdException Locked="false" Priority="62" Name="Light Grid Accent 3"/>
-  <w:LsdException Locked="false" Priority="63" Name="Medium Shading 1 Accent 3"/>
-  <w:LsdException Locked="false" Priority="64" Name="Medium Shading 2 Accent 3"/>
-  <w:LsdException Locked="false" Priority="65" Name="Medium List 1 Accent 3"/>
-  <w:LsdException Locked="false" Priority="66" Name="Medium List 2 Accent 3"/>
-  <w:LsdException Locked="false" Priority="67" Name="Medium Grid 1 Accent 3"/>
-  <w:LsdException Locked="false" Priority="68" Name="Medium Grid 2 Accent 3"/>
-  <w:LsdException Locked="false" Priority="69" Name="Medium Grid 3 Accent 3"/>
-  <w:LsdException Locked="false" Priority="70" Name="Dark List Accent 3"/>
-  <w:LsdException Locked="false" Priority="71" Name="Colorful Shading Accent 3"/>
-  <w:LsdException Locked="false" Priority="72" Name="Colorful List Accent 3"/>
-  <w:LsdException Locked="false" Priority="73" Name="Colorful Grid Accent 3"/>
-  <w:LsdException Locked="false" Priority="60" Name="Light Shading Accent 4"/>
-  <w:LsdException Locked="false" Priority="61" Name="Light List Accent 4"/>
-  <w:LsdException Locked="false" Priority="62" Name="Light Grid Accent 4"/>
-  <w:LsdException Locked="false" Priority="63" Name="Medium Shading 1 Accent 4"/>
-  <w:LsdException Locked="false" Priority="64" Name="Medium Shading 2 Accent 4"/>
-  <w:LsdException Locked="false" Priority="65" Name="Medium List 1 Accent 4"/>
-  <w:LsdException Locked="false" Priority="66" Name="Medium List 2 Accent 4"/>
-  <w:LsdException Locked="false" Priority="67" Name="Medium Grid 1 Accent 4"/>
-  <w:LsdException Locked="false" Priority="68" Name="Medium Grid 2 Accent 4"/>
-  <w:LsdException Locked="false" Priority="69" Name="Medium Grid 3 Accent 4"/>
-  <w:LsdException Locked="false" Priority="70" Name="Dark List Accent 4"/>
-  <w:LsdException Locked="false" Priority="71" Name="Colorful Shading Accent 4"/>
-  <w:LsdException Locked="false" Priority="72" Name="Colorful List Accent 4"/>
-  <w:LsdException Locked="false" Priority="73" Name="Colorful Grid Accent 4"/>
-  <w:LsdException Locked="false" Priority="60" Name="Light Shading Accent 5"/>
-  <w:LsdException Locked="false" Priority="61" Name="Light List Accent 5"/>
-  <w:LsdException Locked="false" Priority="62" Name="Light Grid Accent 5"/>
-  <w:LsdException Locked="false" Priority="63" Name="Medium Shading 1 Accent 5"/>
-  <w:LsdException Locked="false" Priority="64" Name="Medium Shading 2 Accent 5"/>
-  <w:LsdException Locked="false" Priority="65" Name="Medium List 1 Accent 5"/>
-  <w:LsdException Locked="false" Priority="66" Name="Medium List 2 Accent 5"/>
-  <w:LsdException Locked="false" Priority="67" Name="Medium Grid 1 Accent 5"/>
-  <w:LsdException Locked="false" Priority="68" Name="Medium Grid 2 Accent 5"/>
-  <w:LsdException Locked="false" Priority="69" Name="Medium Grid 3 Accent 5"/>
-  <w:LsdException Locked="false" Priority="70" Name="Dark List Accent 5"/>
-  <w:LsdException Locked="false" Priority="71" Name="Colorful Shading Accent 5"/>
-  <w:LsdException Locked="false" Priority="72" Name="Colorful List Accent 5"/>
-  <w:LsdException Locked="false" Priority="73" Name="Colorful Grid Accent 5"/>
-  <w:LsdException Locked="false" Priority="60" Name="Light Shading Accent 6"/>
-  <w:LsdException Locked="false" Priority="61" Name="Light List Accent 6"/>
-  <w:LsdException Locked="false" Priority="62" Name="Light Grid Accent 6"/>
-  <w:LsdException Locked="false" Priority="63" Name="Medium Shading 1 Accent 6"/>
-  <w:LsdException Locked="false" Priority="64" Name="Medium Shading 2 Accent 6"/>
-  <w:LsdException Locked="false" Priority="65" Name="Medium List 1 Accent 6"/>
-  <w:LsdException Locked="false" Priority="66" Name="Medium List 2 Accent 6"/>
-  <w:LsdException Locked="false" Priority="67" Name="Medium Grid 1 Accent 6"/>
-  <w:LsdException Locked="false" Priority="68" Name="Medium Grid 2 Accent 6"/>
-  <w:LsdException Locked="false" Priority="69" Name="Medium Grid 3 Accent 6"/>
-  <w:LsdException Locked="false" Priority="70" Name="Dark List Accent 6"/>
-  <w:LsdException Locked="false" Priority="71" Name="Colorful Shading Accent 6"/>
-  <w:LsdException Locked="false" Priority="72" Name="Colorful List Accent 6"/>
-  <w:LsdException Locked="false" Priority="73" Name="Colorful Grid Accent 6"/>
-  <w:LsdException Locked="false" Priority="19" QFormat="true"
-   Name="Subtle Emphasis"/>
-  <w:LsdException Locked="false" Priority="21" QFormat="true"
-   Name="Intense Emphasis"/>
-  <w:LsdException Locked="false" Priority="31" QFormat="true"
-   Name="Subtle Reference"/>
-  <w:LsdException Locked="false" Priority="32" QFormat="true"
-   Name="Intense Reference"/>
-  <w:LsdException Locked="false" Priority="33" QFormat="true" Name="Book Title"/>
-  <w:LsdException Locked="false" Priority="37" SemiHidden="true"
-   UnhideWhenUsed="true" Name="Bibliography"/>
-  <w:LsdException Locked="false" Priority="39" SemiHidden="true"
-   UnhideWhenUsed="true" QFormat="true" Name="TOC Heading"/>
-  <w:LsdException Locked="false" Priority="41" Name="Plain Table 1"/>
-  <w:LsdException Locked="false" Priority="42" Name="Plain Table 2"/>
-  <w:LsdException Locked="false" Priority="43" Name="Plain Table 3"/>
-  <w:LsdException Locked="false" Priority="44" Name="Plain Table 4"/>
-  <w:LsdException Locked="false" Priority="45" Name="Plain Table 5"/>
-  <w:LsdException Locked="false" Priority="40" Name="Grid Table Light"/>
-  <w:LsdException Locked="false" Priority="46" Name="Grid Table 1 Light"/>
-  <w:LsdException Locked="false" Priority="47" Name="Grid Table 2"/>
-  <w:LsdException Locked="false" Priority="48" Name="Grid Table 3"/>
-  <w:LsdException Locked="false" Priority="49" Name="Grid Table 4"/>
-  <w:LsdException Locked="false" Priority="50" Name="Grid Table 5 Dark"/>
-  <w:LsdException Locked="false" Priority="51" Name="Grid Table 6 Colorful"/>
-  <w:LsdException Locked="false" Priority="52" Name="Grid Table 7 Colorful"/>
-  <w:LsdException Locked="false" Priority="46"
-   Name="Grid Table 1 Light Accent 1"/>
-  <w:LsdException Locked="false" Priority="47" Name="Grid Table 2 Accent 1"/>
-  <w:LsdException Locked="false" Priority="48" Name="Grid Table 3 Accent 1"/>
-  <w:LsdException Locked="false" Priority="49" Name="Grid Table 4 Accent 1"/>
-  <w:LsdException Locked="false" Priority="50" Name="Grid Table 5 Dark Accent 1"/>
-  <w:LsdException Locked="false" Priority="51"
-   Name="Grid Table 6 Colorful Accent 1"/>
-  <w:LsdException Locked="false" Priority="52"
-   Name="Grid Table 7 Colorful Accent 1"/>
-  <w:LsdException Locked="false" Priority="46"
-   Name="Grid Table 1 Light Accent 2"/>
-  <w:LsdException Locked="false" Priority="47" Name="Grid Table 2 Accent 2"/>
-  <w:LsdException Locked="false" Priority="48" Name="Grid Table 3 Accent 2"/>
-  <w:LsdException Locked="false" Priority="49" Name="Grid Table 4 Accent 2"/>
-  <w:LsdException Locked="false" Priority="50" Name="Grid Table 5 Dark Accent 2"/>
-  <w:LsdException Locked="false" Priority="51"
-   Name="Grid Table 6 Colorful Accent 2"/>
-  <w:LsdException Locked="false" Priority="52"
-   Name="Grid Table 7 Colorful Accent 2"/>
-  <w:LsdException Locked="false" Priority="46"
-   Name="Grid Table 1 Light Accent 3"/>
-  <w:LsdException Locked="false" Priority="47" Name="Grid Table 2 Accent 3"/>
-  <w:LsdException Locked="false" Priority="48" Name="Grid Table 3 Accent 3"/>
-  <w:LsdException Locked="false" Priority="49" Name="Grid Table 4 Accent 3"/>
-  <w:LsdException Locked="false" Priority="50" Name="Grid Table 5 Dark Accent 3"/>
-  <w:LsdException Locked="false" Priority="51"
-   Name="Grid Table 6 Colorful Accent 3"/>
-  <w:LsdException Locked="false" Priority="52"
-   Name="Grid Table 7 Colorful Accent 3"/>
-  <w:LsdException Locked="false" Priority="46"
-   Name="Grid Table 1 Light Accent 4"/>
-  <w:LsdException Locked="false" Priority="47" Name="Grid Table 2 Accent 4"/>
-  <w:LsdException Locked="false" Priority="48" Name="Grid Table 3 Accent 4"/>
-  <w:LsdException Locked="false" Priority="49" Name="Grid Table 4 Accent 4"/>
-  <w:LsdException Locked="false" Priority="50" Name="Grid Table 5 Dark Accent 4"/>
-  <w:LsdException Locked="false" Priority="51"
-   Name="Grid Table 6 Colorful Accent 4"/>
-  <w:LsdException Locked="false" Priority="52"
-   Name="Grid Table 7 Colorful Accent 4"/>
-  <w:LsdException Locked="false" Priority="46"
-   Name="Grid Table 1 Light Accent 5"/>
-  <w:LsdException Locked="false" Priority="47" Name="Grid Table 2 Accent 5"/>
-  <w:LsdException Locked="false" Priority="48" Name="Grid Table 3 Accent 5"/>
-  <w:LsdException Locked="false" Priority="49" Name="Grid Table 4 Accent 5"/>
-  <w:LsdException Locked="false" Priority="50" Name="Grid Table 5 Dark Accent 5"/>
-  <w:LsdException Locked="false" Priority="51"
-   Name="Grid Table 6 Colorful Accent 5"/>
-  <w:LsdException Locked="false" Priority="52"
-   Name="Grid Table 7 Colorful Accent 5"/>
-  <w:LsdException Locked="false" Priority="46"
-   Name="Grid Table 1 Light Accent 6"/>
-  <w:LsdException Locked="false" Priority="47" Name="Grid Table 2 Accent 6"/>
-  <w:LsdException Locked="false" Priority="48" Name="Grid Table 3 Accent 6"/>
-  <w:LsdException Locked="false" Priority="49" Name="Grid Table 4 Accent 6"/>
-  <w:LsdException Locked="false" Priority="50" Name="Grid Table 5 Dark Accent 6"/>
-  <w:LsdException Locked="false" Priority="51"
-   Name="Grid Table 6 Colorful Accent 6"/>
-  <w:LsdException Locked="false" Priority="52"
-   Name="Grid Table 7 Colorful Accent 6"/>
-  <w:LsdException Locked="false" Priority="46" Name="List Table 1 Light"/>
-  <w:LsdException Locked="false" Priority="47" Name="List Table 2"/>
-  <w:LsdException Locked="false" Priority="48" Name="List Table 3"/>
-  <w:LsdException Locked="false" Priority="49" Name="List Table 4"/>
-  <w:LsdException Locked="false" Priority="50" Name="List Table 5 Dark"/>
-  <w:LsdException Locked="false" Priority="51" Name="List Table 6 Colorful"/>
-  <w:LsdException Locked="false" Priority="52" Name="List Table 7 Colorful"/>
-  <w:LsdException Locked="false" Priority="46"
-   Name="List Table 1 Light Accent 1"/>
-  <w:LsdException Locked="false" Priority="47" Name="List Table 2 Accent 1"/>
-  <w:LsdException Locked="false" Priority="48" Name="List Table 3 Accent 1"/>
-  <w:LsdException Locked="false" Priority="49" Name="List Table 4 Accent 1"/>
-  <w:LsdException Locked="false" Priority="50" Name="List Table 5 Dark Accent 1"/>
-  <w:LsdException Locked="false" Priority="51"
-   Name="List Table 6 Colorful Accent 1"/>
-  <w:LsdException Locked="false" Priority="52"
-   Name="List Table 7 Colorful Accent 1"/>
-  <w:LsdException Locked="false" Priority="46"
-   Name="List Table 1 Light Accent 2"/>
-  <w:LsdException Locked="false" Priority="47" Name="List Table 2 Accent 2"/>
-  <w:LsdException Locked="false" Priority="48" Name="List Table 3 Accent 2"/>
-  <w:LsdException Locked="false" Priority="49" Name="List Table 4 Accent 2"/>
-  <w:LsdException Locked="false" Priority="50" Name="List Table 5 Dark Accent 2"/>
-  <w:LsdException Locked="false" Priority="51"
-   Name="List Table 6 Colorful Accent 2"/>
-  <w:LsdException Locked="false" Priority="52"
-   Name="List Table 7 Colorful Accent 2"/>
-  <w:LsdException Locked="false" Priority="46"
-   Name="List Table 1 Light Accent 3"/>
-  <w:LsdException Locked="false" Priority="47" Name="List Table 2 Accent 3"/>
-  <w:LsdException Locked="false" Priority="48" Name="List Table 3 Accent 3"/>
-  <w:LsdException Locked="false" Priority="49" Name="List Table 4 Accent 3"/>
-  <w:LsdException Locked="false" Priority="50" Name="List Table 5 Dark Accent 3"/>
-  <w:LsdException Locked="false" Priority="51"
-   Name="List Table 6 Colorful Accent 3"/>
-  <w:LsdException Locked="false" Priority="52"
-   Name="List Table 7 Colorful Accent 3"/>
-  <w:LsdException Locked="false" Priority="46"
-   Name="List Table 1 Light Accent 4"/>
-  <w:LsdException Locked="false" Priority="47" Name="List Table 2 Accent 4"/>
-  <w:LsdException Locked="false" Priority="48" Name="List Table 3 Accent 4"/>
-  <w:LsdException Locked="false" Priority="49" Name="List Table 4 Accent 4"/>
-  <w:LsdException Locked="false" Priority="50" Name="List Table 5 Dark Accent 4"/>
-  <w:LsdException Locked="false" Priority="51"
-   Name="List Table 6 Colorful Accent 4"/>
-  <w:LsdException Locked="false" Priority="52"
-   Name="List Table 7 Colorful Accent 4"/>
-  <w:LsdException Locked="false" Priority="46"
-   Name="List Table 1 Light Accent 5"/>
-  <w:LsdException Locked="false" Priority="47" Name="List Table 2 Accent 5"/>
-  <w:LsdException Locked="false" Priority="48" Name="List Table 3 Accent 5"/>
-  <w:LsdException Locked="false" Priority="49" Name="List Table 4 Accent 5"/>
-  <w:LsdException Locked="false" Priority="50" Name="List Table 5 Dark Accent 5"/>
-  <w:LsdException Locked="false" Priority="51"
-   Name="List Table 6 Colorful Accent 5"/>
-  <w:LsdException Locked="false" Priority="52"
-   Name="List Table 7 Colorful Accent 5"/>
-  <w:LsdException Locked="false" Priority="46"
-   Name="List Table 1 Light Accent 6"/>
-  <w:LsdException Locked="false" Priority="47" Name="List Table 2 Accent 6"/>
-  <w:LsdException Locked="false" Priority="48" Name="List Table 3 Accent 6"/>
-  <w:LsdException Locked="false" Priority="49" Name="List Table 4 Accent 6"/>
-  <w:LsdException Locked="false" Priority="50" Name="List Table 5 Dark Accent 6"/>
-  <w:LsdException Locked="false" Priority="51"
-   Name="List Table 6 Colorful Accent 6"/>
-  <w:LsdException Locked="false" Priority="52"
-   Name="List Table 7 Colorful Accent 6"/>
-  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
-   Name="Mention"/>
-  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
-   Name="Smart Hyperlink"/>
-  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
-   Name="Hashtag"/>
-  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
-   Name="Unresolved Mention"/>
-  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
-   Name="Smart Link"/>
- </w:LatentStyles>
-</xml><![endif]-->
-<style>
-<!--
- /* Font Definitions */
- @font-face
-	{font-family:"Cambria Math";
-	panose-1:2 4 5 3 5 4 6 3 2 4;
-	mso-font-charset:0;
-	mso-generic-font-family:roman;
-	mso-font-pitch:variable;
-	mso-font-signature:-536869121 1107305727 33554432 0 415 0;}
-@font-face
-	{font-family:Georgia;
-	panose-1:2 4 5 2 5 4 5 2 3 3;
-	mso-font-charset:0;
-	mso-generic-font-family:roman;
-	mso-font-pitch:variable;
-	mso-font-signature:647 0 0 0 159 0;}
-@font-face
-	{font-family:"Google Sans";
-	mso-font-alt:Calibri;
-	mso-font-charset:0;
-	mso-generic-font-family:auto;
-	mso-font-pitch:auto;
-	mso-font-signature:0 0 0 0 0 0;}
-@font-face
-	{font-family:"Google Sans Text";
-	mso-font-alt:Calibri;
-	mso-font-charset:0;
-	mso-generic-font-family:auto;
-	mso-font-pitch:auto;
-	mso-font-signature:0 0 0 0 0 0;}
- /* Style Definitions */
- p.MsoNormal, li.MsoNormal, div.MsoNormal
-	{mso-style-unhide:no;
-	mso-style-qformat:yes;
-	mso-style-parent:"";
-	margin:0in;
-	mso-pagination:none;
-	font-size:11.0pt;
-	font-family:"Arial",sans-serif;
-	mso-fareast-font-family:Arial;}
-h1
-	{mso-style-priority:9;
-	mso-style-unhide:no;
-	mso-style-qformat:yes;
-	mso-style-link:"Heading 1 Char";
-	mso-style-next:Normal;
-	margin-top:12.0pt;
-	margin-right:0in;
-	margin-bottom:12.0pt;
-	margin-left:0in;
-	mso-pagination:none;
-	mso-outline-level:1;
-	font-size:24.0pt;
-	font-family:"Arial",sans-serif;
-	mso-font-kerning:0pt;
-	mso-bidi-font-weight:normal;}
-h2
-	{mso-style-priority:9;
-	mso-style-qformat:yes;
-	mso-style-link:"Heading 2 Char";
-	mso-style-next:Normal;
-	margin-top:11.25pt;
-	margin-right:0in;
-	margin-bottom:11.25pt;
-	margin-left:0in;
-	mso-pagination:none;
-	mso-outline-level:2;
-	font-size:18.0pt;
-	font-family:"Arial",sans-serif;
-	mso-bidi-font-weight:normal;}
-h3
-	{mso-style-priority:9;
-	mso-style-qformat:yes;
-	mso-style-link:"Heading 3 Char";
-	mso-style-next:Normal;
-	margin-top:12.0pt;
-	margin-right:0in;
-	margin-bottom:12.0pt;
-	margin-left:0in;
-	mso-pagination:none;
-	mso-outline-level:3;
-	font-size:14.0pt;
-	font-family:"Arial",sans-serif;
-	mso-bidi-font-weight:normal;}
-h4
-	{mso-style-priority:9;
-	mso-style-qformat:yes;
-	mso-style-link:"Heading 4 Char";
-	mso-style-next:Normal;
-	margin-top:12.75pt;
-	margin-right:0in;
-	margin-bottom:12.75pt;
-	margin-left:0in;
-	mso-pagination:none;
-	mso-outline-level:4;
-	font-size:12.0pt;
-	font-family:"Arial",sans-serif;
-	mso-bidi-font-weight:normal;}
-h5
-	{mso-style-noshow:yes;
-	mso-style-priority:9;
-	mso-style-qformat:yes;
-	mso-style-link:"Heading 5 Char";
-	mso-style-next:Normal;
-	margin-top:12.75pt;
-	margin-right:0in;
-	margin-bottom:12.75pt;
-	margin-left:0in;
-	mso-pagination:none;
-	mso-outline-level:5;
-	font-size:9.0pt;
-	font-family:"Arial",sans-serif;
-	mso-bidi-font-weight:normal;}
-h6
-	{mso-style-noshow:yes;
-	mso-style-priority:9;
-	mso-style-qformat:yes;
-	mso-style-link:"Heading 6 Char";
-	mso-style-next:Normal;
-	margin-top:.25in;
-	margin-right:0in;
-	margin-bottom:.25in;
-	margin-left:0in;
-	mso-pagination:none;
-	mso-outline-level:6;
-	font-size:8.0pt;
-	font-family:"Arial",sans-serif;
-	mso-bidi-font-weight:normal;}
-p.MsoTitle, li.MsoTitle, div.MsoTitle
-	{mso-style-priority:10;
-	mso-style-unhide:no;
-	mso-style-qformat:yes;
-	mso-style-link:"Title Char";
-	mso-style-next:Normal;
-	margin-top:24.0pt;
-	margin-right:0in;
-	margin-bottom:6.0pt;
-	margin-left:0in;
-	mso-pagination:lines-together;
-	page-break-after:avoid;
-	font-size:36.0pt;
-	font-family:"Arial",sans-serif;
-	mso-fareast-font-family:Arial;
-	font-weight:bold;
-	mso-bidi-font-weight:normal;}
-p.MsoSubtitle, li.MsoSubtitle, div.MsoSubtitle
-	{mso-style-priority:11;
-	mso-style-unhide:no;
-	mso-style-qformat:yes;
-	mso-style-link:"Subtitle Char";
-	mso-style-next:Normal;
-	margin-top:.25in;
-	margin-right:0in;
-	margin-bottom:4.0pt;
-	margin-left:0in;
-	mso-pagination:lines-together;
-	page-break-after:avoid;
-	font-size:24.0pt;
-	font-family:"Georgia",serif;
-	mso-fareast-font-family:Georgia;
-	mso-bidi-font-family:Georgia;
-	color:#666666;
-	font-style:italic;
-	mso-bidi-font-style:normal;}
-span.Heading1Char
-	{mso-style-name:"Heading 1 Char";
-	mso-style-priority:9;
-	mso-style-unhide:no;
-	mso-style-locked:yes;
-	mso-style-link:"Heading 1";
-	mso-ansi-font-size:24.0pt;
-	mso-bidi-font-size:24.0pt;
-	font-weight:bold;
-	mso-bidi-font-weight:normal;}
-span.Heading2Char
-	{mso-style-name:"Heading 2 Char";
-	mso-style-priority:9;
-	mso-style-unhide:no;
-	mso-style-locked:yes;
-	mso-style-link:"Heading 2";
-	mso-ansi-font-size:18.0pt;
-	mso-bidi-font-size:18.0pt;
-	font-weight:bold;
-	mso-bidi-font-weight:normal;}
-span.Heading3Char
-	{mso-style-name:"Heading 3 Char";
-	mso-style-priority:9;
-	mso-style-unhide:no;
-	mso-style-locked:yes;
-	mso-style-link:"Heading 3";
-	mso-ansi-font-size:14.0pt;
-	mso-bidi-font-size:14.0pt;
-	font-weight:bold;
-	mso-bidi-font-weight:normal;}
-span.Heading4Char
-	{mso-style-name:"Heading 4 Char";
-	mso-style-priority:9;
-	mso-style-unhide:no;
-	mso-style-locked:yes;
-	mso-style-link:"Heading 4";
-	mso-ansi-font-size:12.0pt;
-	mso-bidi-font-size:12.0pt;
-	font-weight:bold;
-	mso-bidi-font-weight:normal;}
-span.Heading5Char
-	{mso-style-name:"Heading 5 Char";
-	mso-style-noshow:yes;
-	mso-style-priority:9;
-	mso-style-unhide:no;
-	mso-style-locked:yes;
-	mso-style-link:"Heading 5";
-	mso-ansi-font-size:9.0pt;
-	mso-bidi-font-size:9.0pt;
-	font-weight:bold;
-	mso-bidi-font-weight:normal;}
-span.Heading6Char
-	{mso-style-name:"Heading 6 Char";
-	mso-style-noshow:yes;
-	mso-style-priority:9;
-	mso-style-unhide:no;
-	mso-style-locked:yes;
-	mso-style-link:"Heading 6";
-	mso-ansi-font-size:8.0pt;
-	mso-bidi-font-size:8.0pt;
-	font-weight:bold;
-	mso-bidi-font-weight:normal;}
-span.TitleChar
-	{mso-style-name:"Title Char";
-	mso-style-priority:10;
-	mso-style-unhide:no;
-	mso-style-locked:yes;
-	mso-style-link:Title;
-	mso-ansi-font-size:36.0pt;
-	mso-bidi-font-size:36.0pt;
-	font-weight:bold;
-	mso-bidi-font-weight:normal;}
-span.SubtitleChar
-	{mso-style-name:"Subtitle Char";
-	mso-style-priority:11;
-	mso-style-unhide:no;
-	mso-style-locked:yes;
-	mso-style-link:Subtitle;
-	mso-ansi-font-size:24.0pt;
-	mso-bidi-font-size:24.0pt;
-	font-family:"Georgia",serif;
-	mso-ascii-font-family:Georgia;
-	mso-fareast-font-family:Georgia;
-	mso-hansi-font-family:Georgia;
-	mso-bidi-font-family:Georgia;
-	color:#666666;
-	font-style:italic;
-	mso-bidi-font-style:normal;}
-.MsoChpDefault
-	{mso-style-type:export-only;
-	mso-default-props:yes;
-	font-size:11.0pt;
-	mso-ansi-font-size:11.0pt;
-	mso-bidi-font-size:11.0pt;
-	font-family:"Arial",sans-serif;
-	mso-ascii-font-family:Arial;
-	mso-fareast-font-family:Arial;
-	mso-hansi-font-family:Arial;
-	mso-bidi-font-family:Arial;
-	mso-font-kerning:0pt;
-	mso-ligatures:none;}
-.MsoPapDefault
-	{mso-style-type:export-only;
-	mso-pagination:none;}
-@page WordSection1
-	{size:8.5in 11.0in;
-	margin:1.0in 1.0in 1.0in 1.0in;
-	mso-header-margin:0in;
-	mso-footer-margin:.5in;
-	mso-page-numbers:1;
-	mso-paper-source:0;}
-div.WordSection1
-	{page:WordSection1;}
- /* List Definitions */
- @list l0
-	{mso-list-id:1348097684;
-	mso-list-template-ids:-1689107898;}
-@list l0:level1
-	{mso-level-tab-stop:none;
-	mso-level-number-position:left;
-	margin-left:30.0pt;
-	text-indent:-.25in;
-	mso-ansi-font-size:11.0pt;
-	mso-bidi-font-size:11.0pt;
-	mso-ascii-font-family:Arial;
-	mso-fareast-font-family:Arial;
-	mso-hansi-font-family:Arial;
-	mso-bidi-font-family:Arial;
-	font-variant:normal !important;
-	color:black;
-	mso-ansi-font-weight:normal;
-	mso-ansi-font-style:normal;
-	text-decoration:none;
-	text-underline:none;
-	text-decoration:none;
-	text-line-through:none;
-	vertical-align:baseline;}
-@list l0:level2
-	{mso-level-number-format:bullet;
-	mso-level-text:○;
-	mso-level-tab-stop:none;
-	mso-level-number-position:left;
-	text-indent:-.25in;
-	mso-ansi-font-size:11.0pt;
-	mso-bidi-font-size:11.0pt;
-	mso-ascii-font-family:Arial;
-	mso-fareast-font-family:Arial;
-	mso-hansi-font-family:Arial;
-	mso-bidi-font-family:Arial;
-	font-variant:normal !important;
-	color:black;
-	mso-ansi-font-weight:normal;
-	mso-ansi-font-style:normal;
-	text-decoration:none;
-	text-underline:none;
-	text-decoration:none;
-	text-line-through:none;
-	vertical-align:baseline;}
-@list l0:level3
-	{mso-level-number-format:bullet;
-	mso-level-text:■;
-	mso-level-tab-stop:none;
-	mso-level-number-position:left;
-	text-indent:-.25in;
-	mso-ansi-font-size:11.0pt;
-	mso-bidi-font-size:11.0pt;
-	mso-ascii-font-family:Arial;
-	mso-fareast-font-family:Arial;
-	mso-hansi-font-family:Arial;
-	mso-bidi-font-family:Arial;
-	font-variant:normal !important;
-	color:black;
-	mso-ansi-font-weight:normal;
-	mso-ansi-font-style:normal;
-	text-decoration:none;
-	text-underline:none;
-	text-decoration:none;
-	text-line-through:none;
-	vertical-align:baseline;}
-@list l0:level4
-	{mso-level-number-format:bullet;
-	mso-level-text:■;
-	mso-level-tab-stop:none;
-	mso-level-number-position:left;
-	text-indent:-.25in;
-	mso-ansi-font-size:11.0pt;
-	mso-bidi-font-size:11.0pt;
-	mso-ascii-font-family:Arial;
-	mso-fareast-font-family:Arial;
-	mso-hansi-font-family:Arial;
-	mso-bidi-font-family:Arial;
-	font-variant:normal !important;
-	color:black;
-	mso-ansi-font-weight:normal;
-	mso-ansi-font-style:normal;
-	text-decoration:none;
-	text-underline:none;
-	text-decoration:none;
-	text-line-through:none;
-	vertical-align:baseline;}
-@list l0:level5
-	{mso-level-number-format:bullet;
-	mso-level-text:■;
-	mso-level-tab-stop:none;
-	mso-level-number-position:left;
-	text-indent:-.25in;
-	mso-ansi-font-size:11.0pt;
-	mso-bidi-font-size:11.0pt;
-	mso-ascii-font-family:Arial;
-	mso-fareast-font-family:Arial;
-	mso-hansi-font-family:Arial;
-	mso-bidi-font-family:Arial;
-	font-variant:normal !important;
-	color:black;
-	mso-ansi-font-weight:normal;
-	mso-ansi-font-style:normal;
-	text-decoration:none;
-	text-underline:none;
-	text-decoration:none;
-	text-line-through:none;
-	vertical-align:baseline;}
-@list l0:level6
-	{mso-level-number-format:bullet;
-	mso-level-text:■;
-	mso-level-tab-stop:none;
-	mso-level-number-position:left;
-	text-indent:-.25in;
-	mso-ansi-font-size:11.0pt;
-	mso-bidi-font-size:11.0pt;
-	mso-ascii-font-family:Arial;
-	mso-fareast-font-family:Arial;
-	mso-hansi-font-family:Arial;
-	mso-bidi-font-family:Arial;
-	font-variant:normal !important;
-	color:black;
-	mso-ansi-font-weight:normal;
-	mso-ansi-font-style:normal;
-	text-decoration:none;
-	text-underline:none;
-	text-decoration:none;
-	text-line-through:none;
-	vertical-align:baseline;}
-@list l0:level7
-	{mso-level-number-format:bullet;
-	mso-level-text:■;
-	mso-level-tab-stop:none;
-	mso-level-number-position:left;
-	text-indent:-.25in;
-	mso-ansi-font-size:11.0pt;
-	mso-bidi-font-size:11.0pt;
-	mso-ascii-font-family:Arial;
-	mso-fareast-font-family:Arial;
-	mso-hansi-font-family:Arial;
-	mso-bidi-font-family:Arial;
-	font-variant:normal !important;
-	color:black;
-	mso-ansi-font-weight:normal;
-	mso-ansi-font-style:normal;
-	text-decoration:none;
-	text-underline:none;
-	text-decoration:none;
-	text-line-through:none;
-	vertical-align:baseline;}
-@list l0:level8
-	{mso-level-number-format:bullet;
-	mso-level-text:■;
-	mso-level-tab-stop:none;
-	mso-level-number-position:left;
-	text-indent:-.25in;
-	mso-ansi-font-size:11.0pt;
-	mso-bidi-font-size:11.0pt;
-	mso-ascii-font-family:Arial;
-	mso-fareast-font-family:Arial;
-	mso-hansi-font-family:Arial;
-	mso-bidi-font-family:Arial;
-	font-variant:normal !important;
-	color:black;
-	mso-ansi-font-weight:normal;
-	mso-ansi-font-style:normal;
-	text-decoration:none;
-	text-underline:none;
-	text-decoration:none;
-	text-line-through:none;
-	vertical-align:baseline;}
-@list l0:level9
-	{mso-level-number-format:bullet;
-	mso-level-text:■;
-	mso-level-tab-stop:none;
-	mso-level-number-position:left;
-	text-indent:-.25in;
-	mso-ansi-font-size:11.0pt;
-	mso-bidi-font-size:11.0pt;
-	mso-ascii-font-family:Arial;
-	mso-fareast-font-family:Arial;
-	mso-hansi-font-family:Arial;
-	mso-bidi-font-family:Arial;
-	font-variant:normal !important;
-	color:black;
-	mso-ansi-font-weight:normal;
-	mso-ansi-font-style:normal;
-	text-decoration:none;
-	text-underline:none;
-	text-decoration:none;
-	text-line-through:none;
-	vertical-align:baseline;}
-ol
-	{margin-bottom:0in;}
-ul
-	{margin-bottom:0in;}
--->
-</style>
-<!--[if gte mso 10]>
-<style>
- /* Style Definitions */
- table.MsoNormalTable
-	{mso-style-name:"Table Normal";
-	mso-tstyle-rowband-size:0;
-	mso-tstyle-colband-size:0;
-	mso-style-noshow:yes;
-	mso-style-priority:99;
-	mso-style-parent:"";
-	mso-padding-alt:0in 5.4pt 0in 5.4pt;
-	mso-para-margin:0in;
-	mso-pagination:none;
-	font-size:11.0pt;
-	font-family:"Arial",sans-serif;}
-table.TableNormal
-	{mso-style-name:TableNormal;
-	mso-tstyle-rowband-size:0;
-	mso-tstyle-colband-size:0;
-	mso-style-unhide:no;
-	mso-style-parent:"";
-	mso-padding-alt:0in 0in 0in 0in;
-	mso-para-margin:0in;
-	mso-pagination:none;
-	font-size:11.0pt;
-	font-family:"Arial",sans-serif;}
-</style>
-<![endif]-->
 </head>
 
 <body lang=EN-US style='tab-interval:.5in;word-wrap:break-word'>
@@ -1844,13 +720,1335 @@ Context & User Settings 20 | Personalized results   may reinforce past clicks on
 User Engagement (CTR, Dwell Time) 20 | While high engagement   is sought, commercial sites often use deceptive tactics to boost initial   clicks.37 | Sites with aggressive   "bait" may get initial clicks, even if users quickly bounce due to   disappointment, still contributing to perceived relevance.
 AI Overviews Integration 13 | Ads integrated   directly into AI Overviews ensure monetization even without traditional   clicks to external sites. | The "free"   query is still a monetization opportunity, with AI summarizing and presenting   commercially-driven options.
 
-
-
 <p class=MsoNormal style='margin-bottom:12.0pt;line-height:114%;border:none;
 mso-padding-alt:31.0pt 31.0pt 31.0pt 31.0pt;mso-border-shadow:yes'><span
 style='font-size:10.0pt;line-height:114%;font-family:"Google Sans Text";
 mso-fareast-font-family:"Google Sans Text";mso-bidi-font-family:"Google Sans Text";
 color:#1B1C1D'><o:p>&nbsp;</o:p></span></p>
+
+<h3 style='margin-top:0in;margin-right:0in;margin-bottom:6.0pt;margin-left:
+0in;line-height:114%'><span style='font-size:12.0pt;line-height:114%;
+font-family:"Google Sans";mso-fareast-font-family:"Google Sans";mso-bidi-font-family:
+"Google Sans";color:#1B1C1D'>2.3. The Recursive Loop: LLMs Trained on Poisoned
+SERP Content Reinforcing Corrupted Definitions<o:p></o:p></span></h3>
+
+<p class=MsoNormal style='margin-bottom:12.0pt;line-height:114%;border:none;
+mso-padding-alt:31.0pt 31.0pt 31.0pt 31.0pt;mso-border-shadow:yes'><b
+style='mso-bidi-font-weight:normal'><span style='font-size:12.0pt;line-height:
+114%;font-family:"Google Sans";mso-fareast-font-family:"Google Sans";
+mso-bidi-font-family:"Google Sans";color:#1B1C1D'><o:p>&nbsp;</o:p></span></b></p>
+
+<p class=MsoNormal style='margin-bottom:12.0pt;line-height:114%;border:none;
+mso-padding-alt:31.0pt 31.0pt 31.0pt 31.0pt;mso-border-shadow:yes'><span
+style='font-size:12.0pt;line-height:114%;font-family:"Google Sans Text";
+mso-fareast-font-family:"Google Sans Text";mso-bidi-font-family:"Google Sans Text";
+color:#1B1C1D'>Large Language Models (LLMs) are trained on vast datasets,
+including the entirety of the web and, implicitly, the Search Engine Results
+Pages (SERPs) that dominate online information access.</span><sup><span
+style='font-size:12.0pt;line-height:114%;font-family:"Google Sans Text";
+mso-fareast-font-family:"Google Sans Text";mso-bidi-font-family:"Google Sans Text";
+color:#575B5F'>14</span></sup><span style='font-size:12.0pt;line-height:114%;
+font-family:"Google Sans Text";mso-fareast-font-family:"Google Sans Text";
+mso-bidi-font-family:"Google Sans Text";color:#1B1C1D'> If Google's SERPs are
+increasingly populated by freemium and ad-laden &quot;free&quot; content, then
+LLMs will inevitably learn and reproduce this distorted definition of
+&quot;free.&quot; This process constitutes an epistemic contamination—a
+systematic degradation of knowledge and understanding within AI models.</span><sup><span
+style='font-size:12.0pt;line-height:114%;font-family:"Google Sans Text";
+mso-fareast-font-family:"Google Sans Text";mso-bidi-font-family:"Google Sans Text";
+color:#575B5F'>17</span></sup><span style='font-size:12.0pt;line-height:114%;
+font-family:"Google Sans Text";mso-fareast-font-family:"Google Sans Text";
+mso-bidi-font-family:"Google Sans Text";color:#1B1C1D'> The AI, which is increasingly
+relied upon as a source of truth and information, thus becomes a vector for
+misinformation about the fundamental nature of &quot;free,&quot; teaching users
+not to trust anything labeled &quot;free&quot; and eroding the philosophical
+underpinnings of generosity and shared resources.<o:p></o:p></span></p>
+
+<p class=MsoNormal style='margin-bottom:12.0pt;line-height:114%;border:none;
+mso-padding-alt:31.0pt 31.0pt 31.0pt 31.0pt;mso-border-shadow:yes'><span
+style='font-size:12.0pt;line-height:114%;font-family:"Google Sans Text";
+mso-fareast-font-family:"Google Sans Text";mso-bidi-font-family:"Google Sans Text";
+color:#1B1C1D'>Research indicates a significant correlation between Google
+rankings and the likelihood of a brand or website being mentioned by AI tools
+like ChatGPT and Perplexity.</span><sup><span style='font-size:12.0pt;
+line-height:114%;font-family:"Google Sans Text";mso-fareast-font-family:"Google Sans Text";
+mso-bidi-font-family:"Google Sans Text";color:#575B5F'>18</span></sup><span
+style='font-size:12.0pt;line-height:114%;font-family:"Google Sans Text";
+mso-fareast-font-family:"Google Sans Text";mso-bidi-font-family:"Google Sans Text";
+color:#1B1C1D'> This direct link means that any bias embedded in Google's
+search results, including the prioritization of monetized &quot;free&quot;
+content, is directly transferred to and amplified by LLM outputs. The
+phenomenon of &quot;bias inheritance&quot; in LLMs means that these models
+propagate and even amplify biases present in their training data, impacting
+their fairness and robustness.</span><sup><span style='font-size:12.0pt;
+line-height:114%;font-family:"Google Sans Text";mso-fareast-font-family:"Google Sans Text";
+mso-bidi-font-family:"Google Sans Text";color:#575B5F'>16</span></sup><span
+style='font-size:12.0pt;line-height:114%;font-family:"Google Sans Text";
+mso-fareast-font-family:"Google Sans Text";mso-bidi-font-family:"Google Sans Text";
+color:#1B1C1D'> Consequently, LLMs will reinforce the freemium interpretation
+of &quot;free,&quot; further solidifying this corrupted definition in the
+collective digital consciousness.<o:p></o:p></span></p>
+
+<p class=MsoNormal style='margin-bottom:12.0pt;line-height:114%;border:none;
+mso-padding-alt:31.0pt 31.0pt 31.0pt 31.0pt;mso-border-shadow:yes'><span
+style='font-size:12.0pt;line-height:114%;font-family:"Google Sans Text";
+mso-fareast-font-family:"Google Sans Text";mso-bidi-font-family:"Google Sans Text";
+color:#1B1C1D'>The observed correlation between Google rankings and LLM
+mentions </span><sup><span style='font-size:12.0pt;line-height:114%;font-family:
+"Google Sans Text";mso-fareast-font-family:"Google Sans Text";mso-bidi-font-family:
+"Google Sans Text";color:#575B5F'>18</span></sup><span style='font-size:12.0pt;
+line-height:114%;font-family:"Google Sans Text";mso-fareast-font-family:"Google Sans Text";
+mso-bidi-font-family:"Google Sans Text";color:#1B1C1D'> establishes a critical
+link in the perpetuation of this semantic distortion. As Google's algorithms
+continue to prioritize commercially-driven freemium content for
+&quot;free&quot; queries, LLMs will increasingly cite, learn from, and
+subsequently recommend these biased sources. This creates a powerful,
+self-reinforcing cycle: Google's economic model drives SEO for freemium
+content, which then achieves higher rankings. LLMs are trained on these biased
+results, which leads them to reinforce the freemium definition of
+&quot;free&quot; in their answers. This, in turn, influences future search
+queries and digital behaviors, further solidifying the distorted semantic
+landscape. This recursive mechanism entrenches deception as an accepted norm in
+the digital realm.<o:p></o:p></span></p>
+
+<p class=MsoNormal style='margin-bottom:12.0pt;line-height:114%;border:none;
+mso-padding-alt:31.0pt 31.0pt 31.0pt 31.0pt;mso-border-shadow:yes'><span
+style='font-size:12.0pt;line-height:114%;font-family:"Google Sans Text";
+mso-fareast-font-family:"Google Sans Text";mso-bidi-font-family:"Google Sans Text";
+color:#1B1C1D'><o:p>&nbsp;</o:p></span></p>
+
+<h2 style='margin-top:0in;margin-right:0in;margin-bottom:6.0pt;margin-left:
+0in;line-height:114%'><span style='font-size:15.0pt;line-height:114%;
+font-family:"Google Sans";mso-fareast-font-family:"Google Sans";mso-bidi-font-family:
+"Google Sans";color:#1B1C1D'>3. Case Studies: The Visible Scars of Semantic
+Distortion<o:p></o:p></span></h2>
+
+<p class=MsoNormal style='margin-bottom:12.0pt;line-height:114%;border:none;
+mso-padding-alt:31.0pt 31.0pt 31.0pt 31.0pt;mso-border-shadow:yes'><b
+style='mso-bidi-font-weight:normal'><span style='font-size:15.0pt;line-height:
+114%;font-family:"Google Sans";mso-fareast-font-family:"Google Sans";
+mso-bidi-font-family:"Google Sans";color:#1B1C1D'><o:p>&nbsp;</o:p></span></b></p>
+
+<p class=MsoNormal style='margin-bottom:12.0pt;line-height:114%;border:none;
+mso-padding-alt:31.0pt 31.0pt 31.0pt 31.0pt;mso-border-shadow:yes'><b
+style='mso-bidi-font-weight:normal'><span style='font-size:15.0pt;line-height:
+114%;font-family:"Google Sans";mso-fareast-font-family:"Google Sans";
+mso-bidi-font-family:"Google Sans";color:#1B1C1D'><o:p>&nbsp;</o:p></span></b></p>
+
+<h3 style='margin-top:0in;margin-right:0in;margin-bottom:6.0pt;margin-left:
+0in;line-height:114%'><span style='font-size:12.0pt;line-height:114%;
+font-family:"Google Sans";mso-fareast-font-family:"Google Sans";mso-bidi-font-family:
+"Google Sans";color:#1B1C1D'>3.1. Tarot Readings &amp; Online Divination: From
+Mystical Exploration to Psychic Upselling<o:p></o:p></span></h3>
+
+<p class=MsoNormal style='margin-bottom:12.0pt;line-height:114%;border:none;
+mso-padding-alt:31.0pt 31.0pt 31.0pt 31.0pt;mso-border-shadow:yes'><b
+style='mso-bidi-font-weight:normal'><span style='font-size:12.0pt;line-height:
+114%;font-family:"Google Sans";mso-fareast-font-family:"Google Sans";
+mso-bidi-font-family:"Google Sans";color:#1B1C1D'><o:p>&nbsp;</o:p></span></b></p>
+
+<p class=MsoNormal style='margin-bottom:12.0pt;line-height:114%;border:none;
+mso-padding-alt:31.0pt 31.0pt 31.0pt 31.0pt;mso-border-shadow:yes'><b
+style='mso-bidi-font-weight:normal'><span style='font-size:12.0pt;line-height:
+114%;font-family:"Google Sans Text";mso-fareast-font-family:"Google Sans Text";
+mso-bidi-font-family:"Google Sans Text";color:#1B1C1D'>Contrast: Tarotsmith.com
+(True Free) vs. SEO-Dominant Platforms (Bait-and-Switch)<o:p></o:p></span></b></p>
+
+<p class=MsoNormal style='margin-bottom:12.0pt;line-height:114%;border:none;
+mso-padding-alt:31.0pt 31.0pt 31.0pt 31.0pt;mso-border-shadow:yes'><span
+style='font-size:12.0pt;line-height:114%;font-family:"Google Sans Text";
+mso-fareast-font-family:"Google Sans Text";mso-bidi-font-family:"Google Sans Text";
+color:#1B1C1D'>Tarotsmith.com stands as an exemplar of a truly free model in
+the realm of online divination. It offers comprehensive tarot readings without
+any upselling or hidden costs, sustaining itself through unobtrusive
+advertisements.</span><sup><span style='font-size:12.0pt;line-height:114%;
+font-family:"Google Sans Text";mso-fareast-font-family:"Google Sans Text";
+mso-bidi-font-family:"Google Sans Text";color:#575B5F'>39</span></sup><span
+style='font-size:12.0pt;line-height:114%;font-family:"Google Sans Text";
+mso-fareast-font-family:"Google Sans Text";mso-bidi-font-family:"Google Sans Text";
+color:#1B1C1D'> The platform, built and maintained by tarot creators since
+2009, focuses on helping users learn symbolism and engage in genuine mystical
+exploration, emphasizing immediate, no-questions-asked readings designed to
+reawaken dormant abilities through study and practice.</span><sup><span
+style='font-size:12.0pt;line-height:114%;font-family:"Google Sans Text";
+mso-fareast-font-family:"Google Sans Text";mso-bidi-font-family:"Google Sans Text";
+color:#575B5F'>40<o:p></o:p></span></sup></p>
+
+<p class=MsoNormal style='margin-bottom:12.0pt;line-height:114%;border:none;
+mso-padding-alt:31.0pt 31.0pt 31.0pt 31.0pt;mso-border-shadow:yes'><span
+style='font-size:12.0pt;line-height:114%;font-family:"Google Sans Text";
+mso-fareast-font-family:"Google Sans Text";mso-bidi-font-family:"Google Sans Text";
+color:#1B1C1D'>In stark contrast, SEO-dominant platforms like
+free-tarot-reading.net and Kasamba exploit the &quot;free tarot reading&quot;
+query to funnel users into costly psychic services. Free-tarot-reading.net,
+while claiming &quot;absolutely free tarot readings,&quot; explicitly promotes
+a paid &quot;AI Tarot Reading app&quot; for specific questions and personalized
+readings, alongside other paid numerology reports.</span><sup><span
+style='font-size:12.0pt;line-height:114%;font-family:"Google Sans Text";
+mso-fareast-font-family:"Google Sans Text";mso-bidi-font-family:"Google Sans Text";
+color:#575B5F'>41</span></sup><span style='font-size:12.0pt;line-height:114%;
+font-family:"Google Sans Text";mso-fareast-font-family:"Google Sans Text";
+mso-bidi-font-family:"Google Sans Text";color:#1B1C1D'> Kasamba aggressively
+advertises &quot;50% off + 3 FREE minutes with 3 psychics&quot; as a bait,
+quickly transitioning to per-minute charges that can range from $1.99 to over
+$20.</span><sup><span style='font-size:12.0pt;line-height:114%;font-family:
+"Google Sans Text";mso-fareast-font-family:"Google Sans Text";mso-bidi-font-family:
+"Google Sans Text";color:#575B5F'>42</span></sup><span style='font-size:12.0pt;
+line-height:114%;font-family:"Google Sans Text";mso-fareast-font-family:"Google Sans Text";
+mso-bidi-font-family:"Google Sans Text";color:#1B1C1D'> Their business model is
+centered on connecting users with &quot;verified psychics, tarot readers,
+astrologers, and relationship experts&quot; for &quot;personalized
+readings&quot; at a premium.</span><sup><span style='font-size:12.0pt;
+line-height:114%;font-family:"Google Sans Text";mso-fareast-font-family:"Google Sans Text";
+mso-bidi-font-family:"Google Sans Text";color:#575B5F'>42<o:p></o:p></span></sup></p>
+
+<p class=MsoNormal style='margin-bottom:12.0pt;line-height:114%;border:none;
+mso-padding-alt:31.0pt 31.0pt 31.0pt 31.0pt;mso-border-shadow:yes'><b
+style='mso-bidi-font-weight:normal'><span style='font-size:12.0pt;line-height:
+114%;font-family:"Google Sans Text";mso-fareast-font-family:"Google Sans Text";
+mso-bidi-font-family:"Google Sans Text";color:#1B1C1D'>Violation of User Intent
+and Erasure of Original Spirit<o:p></o:p></span></b></p>
+
+<p class=MsoNormal style='margin-bottom:12.0pt;line-height:114%;border:none;
+mso-padding-alt:31.0pt 31.0pt 31.0pt 31.0pt;mso-border-shadow:yes'><span
+style='font-size:12.0pt;line-height:114%;font-family:"Google Sans Text";
+mso-fareast-font-family:"Google Sans Text";mso-bidi-font-family:"Google Sans Text";
+color:#1B1C1D'>Users searching for &quot;free tarot reading&quot; typically
+seek a no-cost, no-strings experience for personal reflection, artistic
+engagement, or mystical curiosity.</span><sup><span style='font-size:12.0pt;
+line-height:114%;font-family:"Google Sans Text";mso-fareast-font-family:"Google Sans Text";
+mso-bidi-font-family:"Google Sans Text";color:#575B5F'>40</span></sup><span
+style='font-size:12.0pt;line-height:114%;font-family:"Google Sans Text";
+mso-fareast-font-family:"Google Sans Text";mso-bidi-font-family:"Google Sans Text";
+color:#1B1C1D'> Their intent is fundamentally violated when they are served
+fake readings or trial periods that inevitably demand payment after an initial
+&quot;bait click&quot;.</span><sup><span style='font-size:12.0pt;line-height:
+114%;font-family:"Google Sans Text";mso-fareast-font-family:"Google Sans Text";
+mso-bidi-font-family:"Google Sans Text";color:#575B5F'>37</span></sup><span
+style='font-size:12.0pt;line-height:114%;font-family:"Google Sans Text";
+mso-fareast-font-family:"Google Sans Text";mso-bidi-font-family:"Google Sans Text";
+color:#1B1C1D'> This commercialization has effectively erased the original,
+experimental, artistic, and mystical spirit of online tarot, replacing it with
+transactional &quot;spiritual services.&quot; Disturbingly, Large Language
+Models (LLMs) are increasingly trained on the &quot;drivel&quot; generated by
+these commercial enterprises, further perpetuating a shallow, monetized
+understanding of divination.<o:p></o:p></span></p>
+
+<p class=MsoNormal style='margin-bottom:12.0pt;line-height:114%;border:none;
+mso-padding-alt:31.0pt 31.0pt 31.0pt 31.0pt;mso-border-shadow:yes'><span
+style='font-size:12.0pt;line-height:114%;font-family:"Google Sans Text";
+mso-fareast-font-family:"Google Sans Text";mso-bidi-font-family:"Google Sans Text";
+color:#1B1C1D'>The freemium and free-trial models, typically associated with
+software or digital services </span><sup><span style='font-size:12.0pt;
+line-height:114%;font-family:"Google Sans Text";mso-fareast-font-family:"Google Sans Text";
+mso-bidi-font-family:"Google Sans Text";color:#575B5F'>28</span></sup><span
+style='font-size:12.0pt;line-height:114%;font-family:"Google Sans Text";
+mso-fareast-font-family:"Google Sans Text";mso-bidi-font-family:"Google Sans Text";
+color:#1B1C1D'>, are here aggressively applied to a deeply personal and often
+vulnerable domain: spiritual guidance. Kasamba's &quot;3 free minutes&quot; is
+a classic free trial designed to hook users, often in moments of emotional
+need, into a high-cost, per-minute service.</span><sup><span style='font-size:
+12.0pt;line-height:114%;font-family:"Google Sans Text";mso-fareast-font-family:
+"Google Sans Text";mso-bidi-font-family:"Google Sans Text";color:#575B5F'>42</span></sup><span
+style='font-size:12.0pt;line-height:114%;font-family:"Google Sans Text";
+mso-fareast-font-family:"Google Sans Text";mso-bidi-font-family:"Google Sans Text";
+color:#1B1C1D'> This represents a direct &quot;bait to extract payment
+later&quot; strategy. The psychological impact of offering &quot;instant
+clarity and guidance&quot; under the guise of &quot;free,&quot; only to
+introduce escalating costs, is particularly insidious. This case study
+demonstrates how a business model designed for consumer products is extended
+into a realm where user emotional states can be easily exploited, further
+distorting the meaning of &quot;free&quot; in a sensitive context.<o:p></o:p></span></p>
+
+<p class=MsoNormal style='margin-bottom:12.0pt;line-height:114%;border:none;
+mso-padding-alt:31.0pt 31.0pt 31.0pt 31.0pt;mso-border-shadow:yes'><span
+style='font-size:12.0pt;line-height:114%;font-family:"Google Sans Text";
+mso-fareast-font-family:"Google Sans Text";mso-bidi-font-family:"Google Sans Text";
+color:#1B1C1D'>Tarotsmith.com's model supports the &quot;original spirit&quot;
+of online tarot as an experimental, artistic, and mystical tool for
+self-discovery and learning.</span><sup><span style='font-size:12.0pt;
+line-height:114%;font-family:"Google Sans Text";mso-fareast-font-family:"Google Sans Text";
+mso-bidi-font-family:"Google Sans Text";color:#575B5F'>40</span></sup><span
+style='font-size:12.0pt;line-height:114%;font-family:"Google Sans Text";
+mso-fareast-font-family:"Google Sans Text";mso-bidi-font-family:"Google Sans Text";
+color:#1B1C1D'> Other free, non-manipulative sites in this genre could not
+survive the starvation inflicted upon them, great resources like
+MyDivination.com. In stark contrast, the SEO-dominant sites transformed the
+sacred tradition of tarot into a transactional &quot;service&quot;.</span><sup><span
+style='font-size:12.0pt;line-height:114%;font-family:"Google Sans Text";
+mso-fareast-font-family:"Google Sans Text";mso-bidi-font-family:"Google Sans Text";
+color:#575B5F'>41</span></sup><span style='font-size:12.0pt;line-height:114%;
+font-family:"Google Sans Text";mso-fareast-font-family:"Google Sans Text";
+mso-bidi-font-family:"Google Sans Text";color:#1B1C1D'> This shift not only
+violates the user's initial non-commercial intent but also fundamentally degrades
+the nature of esoteric knowledge itself. When LLMs are subsequently trained on
+the &quot;drivel&quot; of these commercial psychic services, they perpetuate a
+shallow, monetized, and often misleading understanding of divination, further
+eroding genuine spiritual exploration and the integrity of the mystical arts.
+The economic incentive directly leads to a qualitative decline in the very
+content being offered, transforming wisdom into a commodity.<o:p></o:p></span></p>
+
+<p class=MsoNormal style='margin-bottom:12.0pt;line-height:114%;border:none;
+mso-padding-alt:31.0pt 31.0pt 31.0pt 31.0pt;mso-border-shadow:yes'><span
+style='font-size:12.0pt;line-height:114%;font-family:"Google Sans Text";
+mso-fareast-font-family:"Google Sans Text";mso-bidi-font-family:"Google Sans Text";
+color:#1B1C1D'><o:p>&nbsp;</o:p></span></p>
+
+<h3 style='margin-top:0in;margin-right:0in;margin-bottom:6.0pt;margin-left:
+0in;line-height:114%'><span style='font-size:12.0pt;line-height:114%;
+font-family:"Google Sans";mso-fareast-font-family:"Google Sans";mso-bidi-font-family:
+"Google Sans";color:#1B1C1D'>3.2. Free Software &amp; Open Source Tools: The
+Perversion of &quot;Gratis&quot; to &quot;Adware-Infested Trialware&quot;<o:p></o:p></span></h3>
+
+<p class=MsoNormal style='margin-bottom:12.0pt;line-height:114%;border:none;
+mso-padding-alt:31.0pt 31.0pt 31.0pt 31.0pt;mso-border-shadow:yes'><b
+style='mso-bidi-font-weight:normal'><span style='font-size:12.0pt;line-height:
+114%;font-family:"Google Sans";mso-fareast-font-family:"Google Sans";
+mso-bidi-font-family:"Google Sans";color:#1B1C1D'><o:p>&nbsp;</o:p></span></b></p>
+
+<p class=MsoNormal style='margin-bottom:12.0pt;line-height:114%;border:none;
+mso-padding-alt:31.0pt 31.0pt 31.0pt 31.0pt;mso-border-shadow:yes'><b
+style='mso-bidi-font-weight:normal'><span style='font-size:12.0pt;line-height:
+114%;font-family:"Google Sans Text";mso-fareast-font-family:"Google Sans Text";
+mso-bidi-font-family:"Google Sans Text";color:#1B1C1D'>Contrast: Historic
+Open-Source Platforms (SourceForge, GNU.org) vs. Modern SERP Results (Softonic,
+Download.com)<o:p></o:p></span></b></p>
+
+<p class=MsoNormal style='margin-bottom:12.0pt;line-height:114%;border:none;
+mso-padding-alt:31.0pt 31.0pt 31.0pt 31.0pt;mso-border-shadow:yes'><span
+style='font-size:12.0pt;line-height:114%;font-family:"Google Sans Text";
+mso-fareast-font-family:"Google Sans Text";mso-bidi-font-family:"Google Sans Text";
+color:#1B1C1D'>Historically, platforms like SourceForge and GNU.org were
+central to the open-source movement, embodying software that was truly
+&quot;free&quot; in terms of user liberty.</span><sup><span style='font-size:
+12.0pt;line-height:114%;font-family:"Google Sans Text";mso-fareast-font-family:
+"Google Sans Text";mso-bidi-font-family:"Google Sans Text";color:#575B5F'>4</span></sup><span
+style='font-size:12.0pt;line-height:114%;font-family:"Google Sans Text";
+mso-fareast-font-family:"Google Sans Text";mso-bidi-font-family:"Google Sans Text";
+color:#1B1C1D'> The GNU Project's definition of free software emphasizes the
+freedom to run, study, redistribute, and modify the software, explicitly
+stating that &quot;free software is a matter of liberty, not price&quot;.</span><sup><span
+style='font-size:12.0pt;line-height:114%;font-family:"Google Sans Text";
+mso-fareast-font-family:"Google Sans Text";mso-bidi-font-family:"Google Sans Text";
+color:#575B5F'>4</span></sup><span style='font-size:12.0pt;line-height:114%;
+font-family:"Google Sans Text";mso-fareast-font-family:"Google Sans Text";
+mso-bidi-font-family:"Google Sans Text";color:#1B1C1D'> This ethos fostered a
+vibrant culture of sharing and community contribution.</span><sup><span
+style='font-size:12.0pt;line-height:114%;font-family:"Google Sans Text";
+mso-fareast-font-family:"Google Sans Text";mso-bidi-font-family:"Google Sans Text";
+color:#575B5F'>46<o:p></o:p></span></sup></p>
+
+<p class=MsoNormal style='margin-bottom:12.0pt;line-height:114%;border:none;
+mso-padding-alt:31.0pt 31.0pt 31.0pt 31.0pt;mso-border-shadow:yes'><span
+style='font-size:12.0pt;line-height:114%;font-family:"Google Sans Text";
+mso-fareast-font-family:"Google Sans Text";mso-bidi-font-family:"Google Sans Text";
+color:#1B1C1D'>However, modern Search Engine Results Pages (SERPs) for
+&quot;free software&quot; queries frequently prioritize platforms like Softonic
+and Download.com, which are notorious for bundling adware, spyware, and even
+actively malicious software. Softonic has been accused of stealing apps and
+monetizing them with its own ads </span><sup><span style='font-size:12.0pt;
+line-height:114%;font-family:"Google Sans Text";mso-fareast-font-family:"Google Sans Text";
+mso-bidi-font-family:"Google Sans Text";color:#575B5F'>47</span></sup><span
+style='font-size:12.0pt;line-height:114%;font-family:"Google Sans Text";
+mso-fareast-font-family:"Google Sans Text";mso-bidi-font-family:"Google Sans Text";
+color:#1B1C1D'>, using manipulative UI to prompt additional installations, and
+changing user homepages.</span><sup><span style='font-size:12.0pt;line-height:
+114%;font-family:"Google Sans Text";mso-fareast-font-family:"Google Sans Text";
+mso-bidi-font-family:"Google Sans Text";color:#575B5F'>48</span></sup><span
+style='font-size:12.0pt;line-height:114%;font-family:"Google Sans Text";
+mso-fareast-font-family:"Google Sans Text";mso-bidi-font-family:"Google Sans Text";
+color:#1B1C1D'> Download.com has faced criticism for deceptive bundling
+practices that install unwanted programs like &quot;Drop Down Deals,&quot;
+which spy on web traffic and pop up ads.</span><sup><span style='font-size:
+12.0pt;line-height:114%;font-family:"Google Sans Text";mso-fareast-font-family:
+"Google Sans Text";mso-bidi-font-family:"Google Sans Text";color:#575B5F'>49</span></sup><span
+style='font-size:12.0pt;line-height:114%;font-family:"Google Sans Text";
+mso-fareast-font-family:"Google Sans Text";mso-bidi-font-family:"Google Sans Text";
+color:#1B1C1D'> These practices are widely recognized as problematic, with
+adware often disguised as legitimate software or piggybacking on other programs
+to trick users into installation.</span><sup><span style='font-size:12.0pt;
+line-height:114%;font-family:"Google Sans Text";mso-fareast-font-family:"Google Sans Text";
+mso-bidi-font-family:"Google Sans Text";color:#575B5F'>50<o:p></o:p></span></sup></p>
+
+<p class=MsoNormal style='margin-bottom:12.0pt;line-height:114%;border:none;
+mso-padding-alt:31.0pt 31.0pt 31.0pt 31.0pt;mso-border-shadow:yes'><b
+style='mso-bidi-font-weight:normal'><span style='font-size:12.0pt;line-height:
+114%;font-family:"Google Sans Text";mso-fareast-font-family:"Google Sans Text";
+mso-bidi-font-family:"Google Sans Text";color:#1B1C1D'>Ideological Distortion
+and Collapse of User Trust in Downloads<o:p></o:p></span></b></p>
+
+<p class=MsoNormal style='margin-bottom:12.0pt;line-height:114%;border:none;
+mso-padding-alt:31.0pt 31.0pt 31.0pt 31.0pt;mso-border-shadow:yes'><span
+style='font-size:12.0pt;line-height:114%;font-family:"Google Sans Text";
+mso-fareast-font-family:"Google Sans Text";mso-bidi-font-family:"Google Sans Text";
+color:#1B1C1D'>The term &quot;free software&quot; has been ideologically and
+functionally distorted to now imply &quot;adware-infested trialware&quot;
+unless explicitly clarified with terms like &quot;open source&quot; or
+&quot;FOSS&quot; (Free and Open Source Software). This perversion has led to a
+widespread collapse of user trust in downloads labeled &quot;free,&quot; as
+users have learned to anticipate hidden adware, intrusive pop-ups, or
+bait-and-switch tactics.</span><sup><span style='font-size:12.0pt;line-height:
+114%;font-family:"Google Sans Text";mso-fareast-font-family:"Google Sans Text";
+mso-bidi-font-family:"Google Sans Text";color:#575B5F'>47</span></sup><span
+style='font-size:12.0pt;line-height:114%;font-family:"Google Sans Text";
+mso-fareast-font-family:"Google Sans Text";mso-bidi-font-family:"Google Sans Text";
+color:#1B1C1D'> This erosion of trust undermines the very concept of freely
+shared digital tools.<o:p></o:p></span></p>
+
+<p class=MsoNormal style='margin-bottom:12.0pt;line-height:114%;border:none;
+mso-padding-alt:31.0pt 31.0pt 31.0pt 31.0pt;mso-border-shadow:yes'><span
+style='font-size:12.0pt;line-height:114%;font-family:"Google Sans Text";
+mso-fareast-font-family:"Google Sans Text";mso-bidi-font-family:"Google Sans Text";
+color:#1B1C1D'>The semantic shift from &quot;free software&quot; as a symbol of
+user freedom to a synonym for &quot;adware-infested trialware&quot; represents
+a severe and malicious perversion. This goes beyond simple monetization; it
+signifies the weaponization of the term &quot;free&quot; to deceive users into
+installing unwanted, intrusive, or even actively malicious software.</span><sup><span
+style='font-size:12.0pt;line-height:114%;font-family:"Google Sans Text";
+mso-fareast-font-family:"Google Sans Text";mso-bidi-font-family:"Google Sans Text";
+color:#575B5F'>47</span></sup><span style='font-size:12.0pt;line-height:114%;
+font-family:"Google Sans Text";mso-fareast-font-family:"Google Sans Text";
+mso-bidi-font-family:"Google Sans Text";color:#1B1C1D'> The psychological
+impact is profound: users are conditioned to associate &quot;free
+download&quot; with risk, deception, and potential harm, leading to a collapse
+of user trust. This directly undermines the original vision of open software as
+a public good and a tool for empowerment.<o:p></o:p></span></p>
+
+<p class=MsoNormal style='margin-bottom:12.0pt;line-height:114%;border:none;
+mso-padding-alt:31.0pt 31.0pt 31.0pt 31.0pt;mso-border-shadow:yes'><span
+style='font-size:12.0pt;line-height:114%;font-family:"Google Sans Text";
+mso-fareast-font-family:"Google Sans Text";mso-bidi-font-family:"Google Sans Text";
+color:#1B1C1D'>Despite Google's stated spam policies against &quot;deceptive
+sites&quot; and &quot;manipulative behavior&quot; </span><sup><span
+style='font-size:12.0pt;line-height:114%;font-family:"Google Sans Text";
+mso-fareast-font-family:"Google Sans Text";mso-bidi-font-family:"Google Sans Text";
+color:#575B5F'>53</span></sup><span style='font-size:12.0pt;line-height:114%;
+font-family:"Google Sans Text";mso-fareast-font-family:"Google Sans Text";
+mso-bidi-font-family:"Google Sans Text";color:#1B1C1D'>, and its emphasis on
+&quot;quality&quot; and &quot;user experience&quot; </span><sup><span
+style='font-size:12.0pt;line-height:114%;font-family:"Google Sans Text";
+mso-fareast-font-family:"Google Sans Text";mso-bidi-font-family:"Google Sans Text";
+color:#575B5F'>9</span></sup><span style='font-size:12.0pt;line-height:114%;
+font-family:"Google Sans Text";mso-fareast-font-family:"Google Sans Text";
+mso-bidi-font-family:"Google Sans Text";color:#1B1C1D'>, platforms like
+Softonic and Download.com, which engage in well-documented deceptive practices,
+still manage to rank prominently for &quot;free software&quot; queries. This
+suggests a critical algorithmic blind spot, or perhaps a prioritization of
+other ranking signals (e.g., domain authority, content volume, or perceived
+user engagement metrics like clicks, even if followed by immediate bounces due
+to frustration) that these large, commercially-backed platforms possess. The
+economic incentive to surface<o:p></o:p></span></p>
+
+<p class=MsoNormal style='margin-bottom:12.0pt;line-height:114%;border:none;
+mso-padding-alt:31.0pt 31.0pt 31.0pt 31.0pt;mso-border-shadow:yes'><i
+style='mso-bidi-font-style:normal'><span style='font-size:12.0pt;line-height:
+114%;font-family:"Google Sans Text";mso-fareast-font-family:"Google Sans Text";
+mso-bidi-font-family:"Google Sans Text";color:#1B1C1D'>some</span></i><span
+style='font-size:12.0pt;line-height:114%;font-family:"Google Sans Text";
+mso-fareast-font-family:"Google Sans Text";mso-bidi-font-family:"Google Sans Text";
+color:#1B1C1D'> result for &quot;free&quot; queries, even if it is ultimately
+deceptive, appears to outweigh the consistent detection and penalization of
+user harm in these instances.<o:p></o:p></span></p>
+
+<p class=MsoNormal style='margin-bottom:12.0pt;line-height:114%;border:none;
+mso-padding-alt:31.0pt 31.0pt 31.0pt 31.0pt;mso-border-shadow:yes'><span
+style='font-size:12.0pt;line-height:114%;font-family:"Google Sans Text";
+mso-fareast-font-family:"Google Sans Text";mso-bidi-font-family:"Google Sans Text";
+color:#1B1C1D'><o:p>&nbsp;</o:p></span></p>
+
+<h3 style='margin-top:0in;margin-right:0in;margin-bottom:6.0pt;margin-left:
+0in;line-height:114%'><span style='font-size:12.0pt;line-height:114%;
+font-family:"Google Sans";mso-fareast-font-family:"Google Sans";mso-bidi-font-family:
+"Google Sans";color:#1B1C1D'>3.3. Free Music &amp; MP3 Downloads: From
+Accessible Art to Malware Traps and Paywalls<o:p></o:p></span></h3>
+
+<p class=MsoNormal style='margin-bottom:12.0pt;line-height:114%;border:none;
+mso-padding-alt:31.0pt 31.0pt 31.0pt 31.0pt;mso-border-shadow:yes'><b
+style='mso-bidi-font-weight:normal'><span style='font-size:12.0pt;line-height:
+114%;font-family:"Google Sans";mso-fareast-font-family:"Google Sans";
+mso-bidi-font-family:"Google Sans";color:#1B1C1D'><o:p>&nbsp;</o:p></span></b></p>
+
+<p class=MsoNormal style='margin-bottom:12.0pt;line-height:114%;border:none;
+mso-padding-alt:31.0pt 31.0pt 31.0pt 31.0pt;mso-border-shadow:yes'><b
+style='mso-bidi-font-weight:normal'><span style='font-size:12.0pt;line-height:
+114%;font-family:"Google Sans Text";mso-fareast-font-family:"Google Sans Text";
+mso-bidi-font-family:"Google Sans Text";color:#1B1C1D'>Shift: Rich Search
+Results (Jamendo, Internet Archive, Netlabels) vs. SEO-Optimized Garbage and
+DRM Traps<o:p></o:p></span></b></p>
+
+<p class=MsoNormal style='margin-bottom:12.0pt;line-height:114%;border:none;
+mso-padding-alt:31.0pt 31.0pt 31.0pt 31.0pt;mso-border-shadow:yes'><span
+style='font-size:12.0pt;line-height:114%;font-family:"Google Sans Text";
+mso-fareast-font-family:"Google Sans Text";mso-bidi-font-family:"Google Sans Text";
+color:#1B1C1D'>In earlier digital eras, search results for &quot;free music
+downloads&quot; would often lead to platforms like Jamendo, Internet Archive,
+and Netlabels. Jamendo initially provided free, unlimited, ad-free listening
+and MP3 downloads under Creative Commons licenses, sustaining itself through
+commercial licensing for third-party use in projects like film or advertising.</span><sup><span
+style='font-size:12.0pt;line-height:114%;font-family:"Google Sans Text";
+mso-fareast-font-family:"Google Sans Text";mso-bidi-font-family:"Google Sans Text";
+color:#575B5F'>55</span></sup><span style='font-size:12.0pt;line-height:114%;
+font-family:"Google Sans Text";mso-fareast-font-family:"Google Sans Text";
+mso-bidi-font-family:"Google Sans Text";color:#1B1C1D'> The Internet Archive
+offers a vast &quot;Music Collection&quot; for free download and streaming,
+including royalty-free music.</span><sup><span style='font-size:12.0pt;
+line-height:114%;font-family:"Google Sans Text";mso-fareast-font-family:"Google Sans Text";
+mso-bidi-font-family:"Google Sans Text";color:#575B5F'>57</span></sup><span
+style='font-size:12.0pt;line-height:114%;font-family:"Google Sans Text";
+mso-fareast-font-family:"Google Sans Text";mso-bidi-font-family:"Google Sans Text";
+color:#1B1C1D'> Netlabels historically operated as virtual record labels
+distributing music digitally for free, often under Creative Commons licenses,
+fostering a vibrant independent music scene.</span><sup><span style='font-size:
+12.0pt;line-height:114%;font-family:"Google Sans Text";mso-fareast-font-family:
+"Google Sans Text";mso-bidi-font-family:"Google Sans Text";color:#575B5F'>59<o:p></o:p></span></sup></p>
+
+<p class=MsoNormal style='margin-bottom:12.0pt;line-height:114%;border:none;
+mso-padding-alt:31.0pt 31.0pt 31.0pt 31.0pt;mso-border-shadow:yes'><span
+style='font-size:12.0pt;line-height:114%;font-family:"Google Sans Text";
+mso-fareast-font-family:"Google Sans Text";mso-bidi-font-family:"Google Sans Text";
+color:#1B1C1D'>This landscape has drastically changed. Modern search results
+for &quot;free music downloads&quot; are now frequently dominated by
+SEO-optimized &quot;garbage,&quot; paywalled streaming services, and malicious
+malware trap sites. Many sites purporting to offer &quot;free MP3
+downloads&quot; are riddled with intrusive pop-up ads, potential malware risks,
+and bait-and-switch tactics.</span><sup><span style='font-size:12.0pt;
+line-height:114%;font-family:"Google Sans Text";mso-fareast-font-family:"Google Sans Text";
+mso-bidi-font-family:"Google Sans Text";color:#575B5F'>51</span></sup><span
+style='font-size:12.0pt;line-height:114%;font-family:"Google Sans Text";
+mso-fareast-font-family:"Google Sans Text";mso-bidi-font-family:"Google Sans Text";
+color:#1B1C1D'> Users are warned to &quot;beware of sites that may cause you to
+download unwanted software&quot; and to &quot;avoid clicking on pop-up ads, as
+they can redirect you to unsafe sites&quot;.</span><sup><span style='font-size:
+12.0pt;line-height:114%;font-family:"Google Sans Text";mso-fareast-font-family:
+"Google Sans Text";mso-bidi-font-family:"Google Sans Text";color:#575B5F'>51</span></sup><span
+style='font-size:12.0pt;line-height:114%;font-family:"Google Sans Text";
+mso-fareast-font-family:"Google Sans Text";mso-bidi-font-family:"Google Sans Text";
+color:#1B1C1D'> Furthermore, many &quot;free&quot; streaming services are, in
+reality, deeply paywalled, requiring subscriptions or offering limited trials.</span><sup><span
+style='font-size:12.0pt;line-height:114%;font-family:"Google Sans Text";
+mso-fareast-font-family:"Google Sans Text";mso-bidi-font-family:"Google Sans Text";
+color:#575B5F'>65<o:p></o:p></span></sup></p>
+
+<p class=MsoNormal style='margin-bottom:12.0pt;line-height:114%;border:none;
+mso-padding-alt:31.0pt 31.0pt 31.0pt 31.0pt;mso-border-shadow:yes'><b
+style='mso-bidi-font-weight:normal'><span style='font-size:12.0pt;line-height:
+114%;font-family:"Google Sans Text";mso-fareast-font-family:"Google Sans Text";
+mso-bidi-font-family:"Google Sans Text";color:#1B1C1D'>User Suspicion and
+Irritation Triggered by &quot;Free&quot;<o:p></o:p></span></b></p>
+
+<p class=MsoNormal style='margin-bottom:12.0pt;line-height:114%;border:none;
+mso-padding-alt:31.0pt 31.0pt 31.0pt 31.0pt;mso-border-shadow:yes'><span
+style='font-size:12.0pt;line-height:114%;font-family:"Google Sans Text";
+mso-fareast-font-family:"Google Sans Text";mso-bidi-font-family:"Google Sans Text";
+color:#1B1C1D'>The pervasive nature of these deceptive practices means that the
+word &quot;free&quot; in the context of music downloads now triggers immediate
+suspicion or irritation in users. Consumers have learned to anticipate Digital
+Rights Management (DRM) traps, overwhelming pop-ups, hidden costs, or
+bait-and-switches, leading to a degraded user experience and a profound erosion
+of trust.</span><sup><span style='font-size:12.0pt;line-height:114%;font-family:
+"Google Sans Text";mso-fareast-font-family:"Google Sans Text";mso-bidi-font-family:
+"Google Sans Text";color:#575B5F'>37<o:p></o:p></span></sup></p>
+
+<p class=MsoNormal style='margin-bottom:12.0pt;line-height:114%;border:none;
+mso-padding-alt:31.0pt 31.0pt 31.0pt 31.0pt;mso-border-shadow:yes'><span
+style='font-size:12.0pt;line-height:114%;font-family:"Google Sans Text";
+mso-fareast-font-family:"Google Sans Text";mso-bidi-font-family:"Google Sans Text";
+color:#1B1C1D'>Platforms like Jamendo and Netlabels represent early, viable
+models where artists willingly shared music for free under Creative Commons
+licenses, often relying on alternative revenue streams like commercial
+licensing or voluntary donations.</span><sup><span style='font-size:12.0pt;
+line-height:114%;font-family:"Google Sans Text";mso-fareast-font-family:"Google Sans Text";
+mso-bidi-font-family:"Google Sans Text";color:#575B5F'>55</span></sup><span
+style='font-size:12.0pt;line-height:114%;font-family:"Google Sans Text";
+mso-fareast-font-family:"Google Sans Text";mso-bidi-font-family:"Google Sans Text";
+color:#1B1C1D'> The observation that these &quot;once-rich search results&quot;
+are now obscured by commercial &quot;garbage&quot; suggests that the intense
+economic pressure to monetize every click, combined with aggressive SEO
+tactics, actively disadvantages and marginalizes truly open and free cultural
+content. This represents a direct assault on the &quot;commons&quot; model in
+creative industries, where shared cultural assets are systematically privatized
+or rendered inaccessible through algorithmic suppression.<o:p></o:p></span></p>
+
+<p class=MsoNormal style='margin-bottom:12.0pt;line-height:114%;border:none;
+mso-padding-alt:31.0pt 31.0pt 31.0pt 31.0pt;mso-border-shadow:yes'><span
+style='font-size:12.0pt;line-height:114%;font-family:"Google Sans Text";
+mso-fareast-font-family:"Google Sans Text";mso-bidi-font-family:"Google Sans Text";
+color:#1B1C1D'>The widespread proliferation of deceptive &quot;free&quot; music
+sites, characterized by pop-ups, malware, and hidden costs </span><sup><span
+style='font-size:12.0pt;line-height:114%;font-family:"Google Sans Text";
+mso-fareast-font-family:"Google Sans Text";mso-bidi-font-family:"Google Sans Text";
+color:#575B5F'>51</span></sup><span style='font-size:12.0pt;line-height:114%;
+font-family:"Google Sans Text";mso-fareast-font-family:"Google Sans Text";
+mso-bidi-font-family:"Google Sans Text";color:#1B1C1D'>, has conditioned users
+to anticipate &quot;DRM traps, pop-ups, or bait-and-switches.&quot; This is a
+clear cognitive effect of repeated exposure to unethical marketing practices,
+leading to frustration, anger, and a biased judgment of &quot;free&quot; offerings.</span><sup><span
+style='font-size:12.0pt;line-height:114%;font-family:"Google Sans Text";
+mso-fareast-font-family:"Google Sans Text";mso-bidi-font-family:"Google Sans Text";
+color:#575B5F'>37</span></sup><span style='font-size:12.0pt;line-height:114%;
+font-family:"Google Sans Text";mso-fareast-font-family:"Google Sans Text";
+mso-bidi-font-family:"Google Sans Text";color:#1B1C1D'> The term
+&quot;free&quot; itself, once a positive and inviting signal, has been so
+consistently associated with negative experiences that it has become a
+&quot;red flag&quot; for users. This erosion of digital trust </span><sup><span
+style='font-size:12.0pt;line-height:114%;font-family:"Google Sans Text";
+mso-fareast-font-family:"Google Sans Text";mso-bidi-font-family:"Google Sans Text";
+color:#575B5F'>24</span></sup><span style='font-size:12.0pt;line-height:114%;
+font-family:"Google Sans Text";mso-fareast-font-family:"Google Sans Text";
+mso-bidi-font-family:"Google Sans Text";color:#1B1C1D'> is a direct, measurable
+consequence of search engine algorithms prioritizing monetized, often
+deceptive, content.<o:p></o:p></span></p>
+
+<p class=MsoNormal style='margin-bottom:12.0pt;line-height:114%;border:none;
+mso-padding-alt:31.0pt 31.0pt 31.0pt 31.0pt;mso-border-shadow:yes'><span
+style='font-size:12.0pt;line-height:114%;font-family:"Google Sans Text";
+mso-fareast-font-family:"Google Sans Text";mso-bidi-font-family:"Google Sans Text";
+color:#1B1C1D'><o:p>&nbsp;</o:p></span></p>
+
+<h3 style='margin-top:0in;margin-right:0in;margin-bottom:6.0pt;margin-left:
+0in;line-height:114%'><span style='font-size:12.0pt;line-height:114%;
+font-family:"Google Sans";mso-fareast-font-family:"Google Sans";mso-bidi-font-family:
+"Google Sans";color:#1B1C1D'>3.4. Free Online Education: Knowledge as a Lead
+Generator<o:p></o:p></span></h3>
+
+<p class=MsoNormal style='margin-bottom:12.0pt;line-height:114%;border:none;
+mso-padding-alt:31.0pt 31.0pt 31.0pt 31.0pt;mso-border-shadow:yes'><b
+style='mso-bidi-font-weight:normal'><span style='font-size:12.0pt;line-height:
+114%;font-family:"Google Sans";mso-fareast-font-family:"Google Sans";
+mso-bidi-font-family:"Google Sans";color:#1B1C1D'><o:p>&nbsp;</o:p></span></b></p>
+
+<p class=MsoNormal style='margin-bottom:12.0pt;line-height:114%;border:none;
+mso-padding-alt:31.0pt 31.0pt 31.0pt 31.0pt;mso-border-shadow:yes'><b
+style='mso-bidi-font-weight:normal'><span style='font-size:12.0pt;line-height:
+114%;font-family:"Google Sans Text";mso-fareast-font-family:"Google Sans Text";
+mso-bidi-font-family:"Google Sans Text";color:#1B1C1D'>Contrast: Genuinely Free
+Initiatives (Khan Academy, MIT OpenCourseWare) vs. Corporate &quot;Edtech&quot;
+Platforms (Coursera, Udemy)<o:p></o:p></span></b></p>
+
+<p class=MsoNormal style='margin-bottom:12.0pt;line-height:114%;border:none;
+mso-padding-alt:31.0pt 31.0pt 31.0pt 31.0pt;mso-border-shadow:yes'><span
+style='font-size:12.0pt;line-height:114%;font-family:"Google Sans Text";
+mso-fareast-font-family:"Google Sans Text";mso-bidi-font-family:"Google Sans Text";
+color:#1B1C1D'>Genuinely free education initiatives like Khan Academy and MIT
+OpenCourseWare offer high-quality, openly accessible learning materials. Khan
+Academy, a 501(c)(3) non-profit organization, provides over 10,000 video
+lessons across a wide spectrum of academic subjects, all available free to
+users and funded primarily by philanthropic donations.</span><sup><span
+style='font-size:12.0pt;line-height:114%;font-family:"Google Sans Text";
+mso-fareast-font-family:"Google Sans Text";mso-bidi-font-family:"Google Sans Text";
+color:#575B5F'>71</span></sup><span style='font-size:12.0pt;line-height:114%;
+font-family:"Google Sans Text";mso-fareast-font-family:"Google Sans Text";
+mso-bidi-font-family:"Google Sans Text";color:#1B1C1D'> MIT OpenCourseWare
+(OCW) makes course materials from over 2,500 MIT on-campus subjects freely
+available online under Creative Commons licenses, representing a significant
+commitment to open knowledge and global accessibility.</span><sup><span
+style='font-size:12.0pt;line-height:114%;font-family:"Google Sans Text";
+mso-fareast-font-family:"Google Sans Text";mso-bidi-font-family:"Google Sans Text";
+color:#575B5F'>73<o:p></o:p></span></sup></p>
+
+<p class=MsoNormal style='margin-bottom:12.0pt;line-height:114%;border:none;
+mso-padding-alt:31.0pt 31.0pt 31.0pt 31.0pt;mso-border-shadow:yes'><span
+style='font-size:12.0pt;line-height:114%;font-family:"Google Sans Text";
+mso-fareast-font-family:"Google Sans Text";mso-bidi-font-family:"Google Sans Text";
+color:#1B1C1D'>In contrast, many modern &quot;free&quot; online courses are
+primarily lead generators for expensive &quot;certifications&quot; or deeply
+paywalled content. Search engines frequently prioritize large corporate
+&quot;edtech&quot; platforms like Coursera and Udemy, which strategically use
+&quot;free&quot; as a hook. For instance, Coursera offers numerous
+&quot;free&quot; introductory courses that are explicitly designed to funnel
+users into paid specializations, professional certificates, or full degrees,
+with many courses focused on &quot;sales&quot; and &quot;lead generation&quot;
+skills.</span><sup><span style='font-size:12.0pt;line-height:114%;font-family:
+"Google Sans Text";mso-fareast-font-family:"Google Sans Text";mso-bidi-font-family:
+"Google Sans Text";color:#575B5F'>75<o:p></o:p></span></sup></p>
+
+<p class=MsoNormal style='margin-bottom:12.0pt;line-height:114%;border:none;
+mso-padding-alt:31.0pt 31.0pt 31.0pt 31.0pt;mso-border-shadow:yes'><b
+style='mso-bidi-font-weight:normal'><span style='font-size:12.0pt;line-height:
+114%;font-family:"Google Sans Text";mso-fareast-font-family:"Google Sans Text";
+mso-bidi-font-family:"Google Sans Text";color:#1B1C1D'>Erosion of Faith in the
+Accessibility of Knowledge<o:p></o:p></span></b></p>
+
+<p class=MsoNormal style='margin-bottom:12.0pt;line-height:114%;border:none;
+mso-padding-alt:31.0pt 31.0pt 31.0pt 31.0pt;mso-border-shadow:yes'><span
+style='font-size:12.0pt;line-height:114%;font-family:"Google Sans Text";
+mso-fareast-font-family:"Google Sans Text";mso-bidi-font-family:"Google Sans Text";
+color:#1B1C1D'>This pervasive bait-and-switch strategy transforms education
+from a public good into a commercial product, fundamentally eroding public
+faith in the genuine accessibility of knowledge. Users seeking free learning
+are met with a system designed to convert their curiosity into revenue, leading
+to frustration and a sense of deception regarding the promise of
+&quot;free&quot; education.<o:p></o:p></span></p>
+
+<p class=MsoNormal style='margin-bottom:12.0pt;line-height:114%;border:none;
+mso-padding-alt:31.0pt 31.0pt 31.0pt 31.0pt;mso-border-shadow:yes'><span
+style='font-size:12.0pt;line-height:114%;font-family:"Google Sans Text";
+mso-fareast-font-family:"Google Sans Text";mso-bidi-font-family:"Google Sans Text";
+color:#1B1C1D'>Education, historically considered a public good and a
+fundamental right in many societies, is increasingly subjected to the freemium
+business model online. While non-profit initiatives like Khan Academy and MIT
+OpenCourseWare embody the true &quot;free&quot; ethos by providing
+comprehensive, no-cost access to knowledge </span><sup><span style='font-size:
+12.0pt;line-height:114%;font-family:"Google Sans Text";mso-fareast-font-family:
+"Google Sans Text";mso-bidi-font-family:"Google Sans Text";color:#575B5F'>71</span></sup><span
+style='font-size:12.0pt;line-height:114%;font-family:"Google Sans Text";
+mso-fareast-font-family:"Google Sans Text";mso-bidi-font-family:"Google Sans Text";
+color:#1B1C1D'>, corporate edtech platforms like Coursera and Udemy leverage
+the word &quot;free&quot; primarily as a customer acquisition tactic.</span><sup><span
+style='font-size:12.0pt;line-height:114%;font-family:"Google Sans Text";
+mso-fareast-font-family:"Google Sans Text";mso-bidi-font-family:"Google Sans Text";
+color:#575B5F'>28</span></sup><span style='font-size:12.0pt;line-height:114%;
+font-family:"Google Sans Text";mso-fareast-font-family:"Google Sans Text";
+mso-bidi-font-family:"Google Sans Text";color:#1B1C1D'> This strategy aims to
+attract users with basic free content, only to funnel them into expensive
+certifications or premium features.</span><sup><span style='font-size:12.0pt;
+line-height:114%;font-family:"Google Sans Text";mso-fareast-font-family:"Google Sans Text";
+mso-bidi-font-family:"Google Sans Text";color:#575B5F'>75</span></sup><span
+style='font-size:12.0pt;line-height:114%;font-family:"Google Sans Text";
+mso-fareast-font-family:"Google Sans Text";mso-bidi-font-family:"Google Sans Text";
+color:#1B1C1D'> The algorithmic preference for these commercially-backed
+platforms, likely due to their robust SEO and advertising budgets, actively
+marginalizes and obscures truly open educational resources. This represents a
+significant shift from an ethos of shared knowledge to one of commodified
+learning.<o:p></o:p></span></p>
+
+<p class=MsoNormal style='margin-bottom:12.0pt;line-height:114%;border:none;
+mso-padding-alt:31.0pt 31.0pt 31.0pt 31.0pt;mso-border-shadow:yes'><span
+style='font-size:12.0pt;line-height:114%;font-family:"Google Sans Text";
+mso-fareast-font-family:"Google Sans Text";mso-bidi-font-family:"Google Sans Text";
+color:#1B1C1D'>The user's primary intent when searching for &quot;free online
+education&quot; is to acquire knowledge or skills without financial burden.
+However, the dominant edtech platforms, through their freemium models,
+reinterpret this intent not as a desire for pure learning, but as a desire for
+&quot;certification&quot; or career advancement that <i style='mso-bidi-font-style:
+normal'>requires</i> payment.</span><sup><span style='font-size:12.0pt;
+line-height:114%;font-family:"Google Sans Text";mso-fareast-font-family:"Google Sans Text";
+mso-bidi-font-family:"Google Sans Text";color:#575B5F'>75</span></sup><span
+style='font-size:12.0pt;line-height:114%;font-family:"Google Sans Text";
+mso-fareast-font-family:"Google Sans Text";mso-bidi-font-family:"Google Sans Text";
+color:#1B1C1D'> This fundamentally shifts the<o:p></o:p></span></p>
+
+<p class=MsoNormal style='margin-bottom:12.0pt;line-height:114%;border:none;
+mso-padding-alt:31.0pt 31.0pt 31.0pt 31.0pt;mso-border-shadow:yes'><i
+style='mso-bidi-font-style:normal'><span style='font-size:12.0pt;line-height:
+114%;font-family:"Google Sans Text";mso-fareast-font-family:"Google Sans Text";
+mso-bidi-font-family:"Google Sans Text";color:#1B1C1D'>purpose</span></i><span
+style='font-size:12.0pt;line-height:114%;font-family:"Google Sans Text";
+mso-fareast-font-family:"Google Sans Text";mso-bidi-font-family:"Google Sans Text";
+color:#1B1C1D'> of education from enlightenment and personal growth to
+credentialing and transactional value. The &quot;free&quot; content thus serves
+merely as the initial step in a sophisticated sales funnel, transforming the
+act of learning into a commercial journey. This has broader implications for
+equitable access to high-quality knowledge and perpetuates digital divides.<o:p></o:p></span></p>
+
+<p class=MsoNormal style='margin-bottom:12.0pt;line-height:114%;border:none;
+mso-padding-alt:31.0pt 31.0pt 31.0pt 31.0pt;mso-border-shadow:yes'><span
+style='font-size:12.0pt;line-height:114%;font-family:"Google Sans Text";
+mso-fareast-font-family:"Google Sans Text";mso-bidi-font-family:"Google Sans Text";
+color:#1B1C1D'><o:p>&nbsp;</o:p></span></p>
+
+<h3 style='margin-top:0in;margin-right:0in;margin-bottom:6.0pt;margin-left:
+0in;line-height:114%'><span style='font-size:12.0pt;line-height:114%;
+font-family:"Google Sans";mso-fareast-font-family:"Google Sans";mso-bidi-font-family:
+"Google Sans";color:#1B1C1D'>3.5. Free Ebooks &amp; Literature: The
+Disappearance of the Public Domain<o:p></o:p></span></h3>
+
+<p class=MsoNormal style='margin-bottom:12.0pt;line-height:114%;border:none;
+mso-padding-alt:31.0pt 31.0pt 31.0pt 31.0pt;mso-border-shadow:yes'><b
+style='mso-bidi-font-weight:normal'><span style='font-size:12.0pt;line-height:
+114%;font-family:"Google Sans";mso-fareast-font-family:"Google Sans";
+mso-bidi-font-family:"Google Sans";color:#1B1C1D'><o:p>&nbsp;</o:p></span></b></p>
+
+<p class=MsoNormal style='margin-bottom:12.0pt;line-height:114%;border:none;
+mso-padding-alt:31.0pt 31.0pt 31.0pt 31.0pt;mso-border-shadow:yes'><b
+style='mso-bidi-font-weight:normal'><span style='font-size:12.0pt;line-height:
+114%;font-family:"Google Sans Text";mso-fareast-font-family:"Google Sans Text";
+mso-bidi-font-family:"Google Sans Text";color:#1B1C1D'>Tracking: Actual Public
+Domain Resources (Project Gutenberg, LibGen, ManyBooks) vs. Kindle Spam and
+Subscription Traps<o:p></o:p></span></b></p>
+
+<p class=MsoNormal style='margin-bottom:12.0pt;line-height:114%;border:none;
+mso-padding-alt:31.0pt 31.0pt 31.0pt 31.0pt;mso-border-shadow:yes'><span
+style='font-size:12.0pt;line-height:114%;font-family:"Google Sans Text";
+mso-fareast-font-family:"Google Sans Text";mso-bidi-font-family:"Google Sans Text";
+color:#1B1C1D'>Historically, and still today, platforms like Project Gutenberg,
+Library Genesis (LibGen), and ManyBooks serve as crucial repositories of
+genuinely free ebooks and literature. Project Gutenberg, a volunteer-driven
+initiative, offers over 75,000 free eBooks, primarily public domain works,
+explicitly stating &quot;No fee or registration! Everything... is gratis,
+libre, and completely without cost&quot;.</span><sup><span style='font-size:
+12.0pt;line-height:114%;font-family:"Google Sans Text";mso-fareast-font-family:
+"Google Sans Text";mso-bidi-font-family:"Google Sans Text";color:#575B5F'>77</span></sup><span
+style='font-size:12.0pt;line-height:114%;font-family:"Google Sans Text";
+mso-fareast-font-family:"Google Sans Text";mso-bidi-font-family:"Google Sans Text";
+color:#1B1C1D'> LibGen is a &quot;shadow library&quot; providing free access to
+scholarly articles and books that are often otherwise paywalled, describing
+itself as a &quot;links aggregator&quot; for content &quot;collected from
+publicly available public Internet resources&quot; or uploaded by users.</span><sup><span
+style='font-size:12.0pt;line-height:114%;font-family:"Google Sans Text";
+mso-fareast-font-family:"Google Sans Text";mso-bidi-font-family:"Google Sans Text";
+color:#575B5F'>79</span></sup><span style='font-size:12.0pt;line-height:114%;
+font-family:"Google Sans Text";mso-fareast-font-family:"Google Sans Text";
+mso-bidi-font-family:"Google Sans Text";color:#1B1C1D'> ManyBooks also offers a
+large collection of free ebooks, often with minimal or no ads.</span><sup><span
+style='font-size:12.0pt;line-height:114%;font-family:"Google Sans Text";
+mso-fareast-font-family:"Google Sans Text";mso-bidi-font-family:"Google Sans Text";
+color:#575B5F'>81<o:p></o:p></span></sup></p>
+
+<p class=MsoNormal style='margin-bottom:12.0pt;line-height:114%;border:none;
+mso-padding-alt:31.0pt 31.0pt 31.0pt 31.0pt;mso-border-shadow:yes'><span
+style='font-size:12.0pt;line-height:114%;font-family:"Google Sans Text";
+mso-fareast-font-family:"Google Sans Text";mso-bidi-font-family:"Google Sans Text";
+color:#1B1C1D'>However, queries for &quot;free ebook&quot; now overwhelmingly
+lead to Kindle spam, deceptive subscription traps, or fake download sites.
+These sites are often stuffed with intrusive ads and low-quality AI filler
+content. Some even engage in outright piracy, charging users for content that should
+be free, or distributing &quot;poisoned ebooks&quot; designed to hack user
+accounts and compromise Amazon accounts.</span><sup><span style='font-size:
+12.0pt;line-height:114%;font-family:"Google Sans Text";mso-fareast-font-family:
+"Google Sans Text";mso-bidi-font-family:"Google Sans Text";color:#575B5F'>83<o:p></o:p></span></sup></p>
+
+<p class=MsoNormal style='margin-bottom:12.0pt;line-height:114%;border:none;
+mso-padding-alt:31.0pt 31.0pt 31.0pt 31.0pt;mso-border-shadow:yes'><b
+style='mso-bidi-font-weight:normal'><span style='font-size:12.0pt;line-height:
+114%;font-family:"Google Sans Text";mso-fareast-font-family:"Google Sans Text";
+mso-bidi-font-family:"Google Sans Text";color:#1B1C1D'>Harm to Readers,
+Authors, and Open Literary Culture<o:p></o:p></span></b></p>
+
+<p class=MsoNormal style='margin-bottom:12.0pt;line-height:114%;border:none;
+mso-padding-alt:31.0pt 31.0pt 31.0pt 31.0pt;mso-border-shadow:yes'><span
+style='font-size:12.0pt;line-height:114%;font-family:"Google Sans Text";
+mso-fareast-font-family:"Google Sans Text";mso-bidi-font-family:"Google Sans Text";
+color:#1B1C1D'>This systematic redirection harms readers by exposing them to
+scams, malware, and low-quality, AI-generated content, while obscuring
+legitimate free resources. It also harms authors, whose works may be pirated or
+whose ability to connect with readers through genuine free offerings is
+diminished. Ultimately, this corruption of &quot;free&quot; significantly
+damages the concept of an open literary culture and the accessibility of shared
+knowledge.<o:p></o:p></span></p>
+
+<p class=MsoNormal style='margin-bottom:12.0pt;line-height:114%;border:none;
+mso-padding-alt:31.0pt 31.0pt 31.0pt 31.0pt;mso-border-shadow:yes'><span
+style='font-size:12.0pt;line-height:114%;font-family:"Google Sans Text";
+mso-fareast-font-family:"Google Sans Text";mso-bidi-font-family:"Google Sans Text";
+color:#1B1C1D'>The public domain represents a collective cultural heritage,
+freely accessible to all. Projects like Project Gutenberg </span><sup><span
+style='font-size:12.0pt;line-height:114%;font-family:"Google Sans Text";
+mso-fareast-font-family:"Google Sans Text";mso-bidi-font-family:"Google Sans Text";
+color:#575B5F'>77</span></sup><span style='font-size:12.0pt;line-height:114%;
+font-family:"Google Sans Text";mso-fareast-font-family:"Google Sans Text";
+mso-bidi-font-family:"Google Sans Text";color:#1B1C1D'> are foundational to
+this concept in the digital age. The algorithmic prioritization of commercial
+sites—such as Kindle spam, subscription traps, or even pirated content sites </span><sup><span
+style='font-size:12.0pt;line-height:114%;font-family:"Google Sans Text";
+mso-fareast-font-family:"Google Sans Text";mso-bidi-font-family:"Google Sans Text";
+color:#575B5F'>83</span></sup><span style='font-size:12.0pt;line-height:114%;
+font-family:"Google Sans Text";mso-fareast-font-family:"Google Sans Text";
+mso-bidi-font-family:"Google Sans Text";color:#1B1C1D'>—for &quot;free
+ebook&quot; queries effectively &quot;encloses&quot; this digital commons.
+Users are directed towards private, monetized access points for content that,
+by its very nature, should be gratis and libre. This is not merely a semantic
+distortion but a direct attack on the fundamental principle of shared cultural
+resources, transforming common intellectual property into a private revenue
+stream.<o:p></o:p></span></p>
+
+<p class=MsoNormal style='margin-bottom:12.0pt;line-height:114%;border:none;
+mso-padding-alt:31.0pt 31.0pt 31.0pt 31.0pt;mso-border-shadow:yes'><span
+style='font-size:12.0pt;line-height:114%;font-family:"Google Sans Text";
+mso-fareast-font-family:"Google Sans Text";mso-bidi-font-family:"Google Sans Text";
+color:#1B1C1D'>The explicit mention of &quot;AI filler content&quot; in fake
+download sites </span><sup><span style='font-size:12.0pt;line-height:114%;
+font-family:"Google Sans Text";mso-fareast-font-family:"Google Sans Text";
+mso-bidi-font-family:"Google Sans Text";color:#575B5F'>83</span></sup><span
+style='font-size:12.0pt;line-height:114%;font-family:"Google Sans Text";
+mso-fareast-font-family:"Google Sans Text";mso-bidi-font-family:"Google Sans Text";
+color:#1B1C1D'> connects directly to the broader problem of &quot;AI
+slop&quot;—low-quality, mass-produced content generated by AI with minimal
+human oversight.</span><sup><span style='font-size:12.0pt;line-height:114%;
+font-family:"Google Sans Text";mso-fareast-font-family:"Google Sans Text";
+mso-bidi-font-family:"Google Sans Text";color:#575B5F'>24</span></sup><span
+style='font-size:12.0pt;line-height:114%;font-family:"Google Sans Text";
+mso-fareast-font-family:"Google Sans Text";mso-bidi-font-family:"Google Sans Text";
+color:#1B1C1D'> If search algorithms prioritize these sites, and subsequently,
+if LLMs are trained on this degraded content </span><sup><span
+style='font-size:12.0pt;line-height:114%;font-family:"Google Sans Text";
+mso-fareast-font-family:"Google Sans Text";mso-bidi-font-family:"Google Sans Text";
+color:#575B5F'>14</span></sup><span style='font-size:12.0pt;line-height:114%;
+font-family:"Google Sans Text";mso-fareast-font-family:"Google Sans Text";
+mso-bidi-font-family:"Google Sans Text";color:#1B1C1D'>, it creates a recursive
+problem. The search for genuine, high-quality free literature leads to
+AI-generated garbage, which then further corrupts the training data for future
+AI models. This cycle not only harms readers by diminishing the quality of
+available content but also poses a significant threat to the integrity and
+authenticity of digital literary culture.<o:p></o:p></span></p>
+
+<p class=MsoNormal style='margin-bottom:12.0pt;line-height:114%;border:none;
+mso-padding-alt:31.0pt 31.0pt 31.0pt 31.0pt;mso-border-shadow:yes'><span
+style='font-size:12.0pt;line-height:114%;font-family:"Google Sans Text";
+mso-fareast-font-family:"Google Sans Text";mso-bidi-font-family:"Google Sans Text";
+color:#1B1C1D'><o:p>&nbsp;</o:p></span></p>
+
+<h3 style='margin-top:0in;margin-right:0in;margin-bottom:6.0pt;margin-left:
+0in;line-height:114%'><span style='font-size:12.0pt;line-height:114%;
+font-family:"Google Sans";mso-fareast-font-family:"Google Sans";mso-bidi-font-family:
+"Google Sans";color:#1B1C1D'>3.6. Free Games: The Descent into Predatory
+Freemium Skinnerboxes<o:p></o:p></span></h3>
+
+<p class=MsoNormal style='margin-bottom:12.0pt;line-height:114%;border:none;
+mso-padding-alt:31.0pt 31.0pt 31.0pt 31.0pt;mso-border-shadow:yes'><b
+style='mso-bidi-font-weight:normal'><span style='font-size:12.0pt;line-height:
+114%;font-family:"Google Sans";mso-fareast-font-family:"Google Sans";
+mso-bidi-font-family:"Google Sans";color:#1B1C1D'><o:p>&nbsp;</o:p></span></b></p>
+
+<p class=MsoNormal style='margin-bottom:12.0pt;line-height:114%;border:none;
+mso-padding-alt:31.0pt 31.0pt 31.0pt 31.0pt;mso-border-shadow:yes'><b
+style='mso-bidi-font-weight:normal'><span style='font-size:12.0pt;line-height:
+114%;font-family:"Google Sans Text";mso-fareast-font-family:"Google Sans Text";
+mso-bidi-font-family:"Google Sans Text";color:#1B1C1D'>Comparison: Indie Game
+Sites and Flash Game Archives (Newgrounds, itch.io/free) vs. Mobile App Stores’
+Monetization Loops<o:p></o:p></span></b></p>
+
+<p class=MsoNormal style='margin-bottom:12.0pt;line-height:114%;border:none;
+mso-padding-alt:31.0pt 31.0pt 31.0pt 31.0pt;mso-border-shadow:yes'><span
+style='font-size:12.0pt;line-height:114%;font-family:"Google Sans Text";
+mso-fareast-font-family:"Google Sans Text";mso-bidi-font-family:"Google Sans Text";
+color:#1B1C1D'>Historically, platforms like Newgrounds and itch.io/free served
+as vibrant hubs for genuinely free games, often showcasing indie developers'
+creative expressions and experimental Flash games.</span><sup><span
+style='font-size:12.0pt;line-height:114%;font-family:"Google Sans Text";
+mso-fareast-font-family:"Google Sans Text";mso-bidi-font-family:"Google Sans Text";
+color:#575B5F'>85</span></sup><span style='font-size:12.0pt;line-height:114%;
+font-family:"Google Sans Text";mso-fareast-font-family:"Google Sans Text";
+mso-bidi-font-family:"Google Sans Text";color:#1B1C1D'> Newgrounds provided an
+API for developers to create and share games </span><sup><span
+style='font-size:12.0pt;line-height:114%;font-family:"Google Sans Text";
+mso-fareast-font-family:"Google Sans Text";mso-bidi-font-family:"Google Sans Text";
+color:#575B5F'>85</span></sup><span style='font-size:12.0pt;line-height:114%;
+font-family:"Google Sans Text";mso-fareast-font-family:"Google Sans Text";
+mso-bidi-font-family:"Google Sans Text";color:#1B1C1D'>, while itch.io hosts a
+vast collection of free indie games and assets, often operating on a &quot;name
+your price&quot; model or entirely gratis.</span><sup><span style='font-size:
+12.0pt;line-height:114%;font-family:"Google Sans Text";mso-fareast-font-family:
+"Google Sans Text";mso-bidi-font-family:"Google Sans Text";color:#575B5F'>87<o:p></o:p></span></sup></p>
+
+<p class=MsoNormal style='margin-bottom:12.0pt;line-height:114%;border:none;
+mso-padding-alt:31.0pt 31.0pt 31.0pt 31.0pt;mso-border-shadow:yes'><span
+style='font-size:12.0pt;line-height:114%;font-family:"Google Sans Text";
+mso-fareast-font-family:"Google Sans Text";mso-bidi-font-family:"Google Sans Text";
+color:#1B1C1D'>In stark contrast, the term &quot;free game&quot; has descended
+into a synonym for &quot;predatory freemium slot-machine skinnerbox&quot; in
+mobile app stores. These games, while initially &quot;free to download,&quot;
+are designed with aggressive in-app purchases (IAPs), energy meters, loot
+boxes, and pay-to-win economies.</span><sup><span style='font-size:12.0pt;
+line-height:114%;font-family:"Google Sans Text";mso-fareast-font-family:"Google Sans Text";
+mso-bidi-font-family:"Google Sans Text";color:#575B5F'>89</span></sup><span
+style='font-size:12.0pt;line-height:114%;font-family:"Google Sans Text";
+mso-fareast-font-family:"Google Sans Text";mso-bidi-font-family:"Google Sans Text";
+color:#1B1C1D'> A 2020 study revealed that over half of games on both Google
+Play Store and Apple App Store contained loot boxes, a primary driver of high
+revenue, with free-to-play being the &quot;single most dominant business model
+in the mobile apps industry&quot;.</span><sup><span style='font-size:12.0pt;
+line-height:114%;font-family:"Google Sans Text";mso-fareast-font-family:"Google Sans Text";
+mso-bidi-font-family:"Google Sans Text";color:#575B5F'>89</span></sup><span
+style='font-size:12.0pt;line-height:114%;font-family:"Google Sans Text";
+mso-fareast-font-family:"Google Sans Text";mso-bidi-font-family:"Google Sans Text";
+color:#1B1C1D'> Microtransactions, often costing too much for their worth, are
+designed to encourage repeated purchases.</span><sup><span style='font-size:
+12.0pt;line-height:114%;font-family:"Google Sans Text";mso-fareast-font-family:
+"Google Sans Text";mso-bidi-font-family:"Google Sans Text";color:#575B5F'>89<o:p></o:p></span></sup></p>
+
+<p class=MsoNormal style='margin-bottom:12.0pt;line-height:114%;border:none;
+mso-padding-alt:31.0pt 31.0pt 31.0pt 31.0pt;mso-border-shadow:yes'><b
+style='mso-bidi-font-weight:normal'><span style='font-size:12.0pt;line-height:
+114%;font-family:"Google Sans Text";mso-fareast-font-family:"Google Sans Text";
+mso-bidi-font-family:"Google Sans Text";color:#1B1C1D'>Search Engines as
+&quot;Pimp-Hubs&quot; for Psychological Exploitation<o:p></o:p></span></b></p>
+
+<p class=MsoNormal style='margin-bottom:12.0pt;line-height:114%;border:none;
+mso-padding-alt:31.0pt 31.0pt 31.0pt 31.0pt;mso-border-shadow:yes'><span
+style='font-size:12.0pt;line-height:114%;font-family:"Google Sans Text";
+mso-fareast-font-family:"Google Sans Text";mso-bidi-font-family:"Google Sans Text";
+color:#1B1C1D'>Search engines, by prioritizing these heavily monetized
+&quot;free&quot; games in their results, effectively act as
+&quot;pimp-hubs&quot; for psychological monetization loops. These loops are
+often designed to exploit human psychology, particularly targeting vulnerable
+users, including children.</span><sup><span style='font-size:12.0pt;line-height:
+114%;font-family:"Google Sans Text";mso-fareast-font-family:"Google Sans Text";
+mso-bidi-font-family:"Google Sans Text";color:#575B5F'>89</span></sup><span
+style='font-size:12.0pt;line-height:114%;font-family:"Google Sans Text";
+mso-fareast-font-family:"Google Sans Text";mso-bidi-font-family:"Google Sans Text";
+color:#1B1C1D'> The widespread usage of microtransactions and loot boxes has
+garnered significant criticism for facilitating gambling behaviors and
+encouraging overspending.</span><sup><span style='font-size:12.0pt;line-height:
+114%;font-family:"Google Sans Text";mso-fareast-font-family:"Google Sans Text";
+mso-bidi-font-family:"Google Sans Text";color:#575B5F'>89</span></sup><span
+style='font-size:12.0pt;line-height:114%;font-family:"Google Sans Text";
+mso-fareast-font-family:"Google Sans Text";mso-bidi-font-family:"Google Sans Text";
+color:#1B1C1D'> This algorithmic prioritization of predatory models represents
+a profound ethical failure.<o:p></o:p></span></p>
+
+<p class=MsoNormal style='margin-bottom:12.0pt;line-height:114%;border:none;
+mso-padding-alt:31.0pt 31.0pt 31.0pt 31.0pt;mso-border-shadow:yes'><span
+style='font-size:12.0pt;line-height:114%;font-family:"Google Sans Text";
+mso-fareast-font-family:"Google Sans Text";mso-bidi-font-family:"Google Sans Text";
+color:#1B1C1D'>The evolution of &quot;free games&quot; from creative indie
+projects to &quot;predatory freemium slot-machine skinnerboxes&quot; signifies
+a deliberate design shift towards exploitation, rather than mere entertainment.
+Microtransactions, loot boxes, and pay-to-win mechanics are not simply business
+models; they are engineered psychological loops designed to extract maximum
+revenue.</span><sup><span style='font-size:12.0pt;line-height:114%;font-family:
+"Google Sans Text";mso-fareast-font-family:"Google Sans Text";mso-bidi-font-family:
+"Google Sans Text";color:#575B5F'>89</span></sup><span style='font-size:12.0pt;
+line-height:114%;font-family:"Google Sans Text";mso-fareast-font-family:"Google Sans Text";
+mso-bidi-font-family:"Google Sans Text";color:#1B1C1D'> The fact that search
+engines prioritize these results means they are actively facilitating and
+profiting from the exploitation of user psychology, including that of children.</span><sup><span
+style='font-size:12.0pt;line-height:114%;font-family:"Google Sans Text";
+mso-fareast-font-family:"Google Sans Text";mso-bidi-font-family:"Google Sans Text";
+color:#575B5F'>89</span></sup><span style='font-size:12.0pt;line-height:114%;
+font-family:"Google Sans Text";mso-fareast-font-family:"Google Sans Text";
+mso-bidi-font-family:"Google Sans Text";color:#1B1C1D'> This highlights a
+severe ethical lapse where algorithmic ranking implicitly endorses and promotes
+business practices that are widely criticized for their manipulative and
+potentially harmful nature.<o:p></o:p></span></p>
+
+<p class=MsoNormal style='margin-bottom:12.0pt;line-height:114%;border:none;
+mso-padding-alt:31.0pt 31.0pt 31.0pt 31.0pt;mso-border-shadow:yes'><span
+style='font-size:12.0pt;line-height:114%;font-family:"Google Sans Text";
+mso-fareast-font-family:"Google Sans Text";mso-bidi-font-family:"Google Sans Text";
+color:#1B1C1D'>The pervasive presence of predatory monetization in games
+labeled &quot;free&quot; has led to a complete semantic perversion: &quot;free
+game&quot; is now widely understood to imply the necessity of in-app purchases
+and pay-to-win mechanics to truly progress or enjoy the experience.</span><sup><span
+style='font-size:12.0pt;line-height:114%;font-family:"Google Sans Text";
+mso-fareast-font-family:"Google Sans Text";mso-bidi-font-family:"Google Sans Text";
+color:#575B5F'>89</span></sup><span style='font-size:12.0pt;line-height:114%;
+font-family:"Google Sans Text";mso-fareast-font-family:"Google Sans Text";
+mso-bidi-font-family:"Google Sans Text";color:#1B1C1D'> This normalizes a
+transactional relationship with entertainment that was once freely accessible
+or supported by non-predatory models. This shift impacts user expectations,
+teaches a generation that &quot;free&quot; always comes with hidden costs or
+strings, and potentially shapes future consumption habits towards constant
+monetization in digital leisure, eroding the very concept of gratuitous
+enjoyment.<o:p></o:p></span></p>
+
+<p class=MsoNormal style='margin-bottom:12.0pt;line-height:114%;border:none;
+mso-padding-alt:31.0pt 31.0pt 31.0pt 31.0pt;mso-border-shadow:yes'><span
+style='font-size:12.0pt;line-height:114%;font-family:"Google Sans Text";
+mso-fareast-font-family:"Google Sans Text";mso-bidi-font-family:"Google Sans Text";
+color:#1B1C1D'><o:p>&nbsp;</o:p></span></p>
+
+<p class=MsoNormal style='margin-bottom:12.0pt;line-height:114%;border:none;
+mso-padding-alt:31.0pt 31.0pt 31.0pt 31.0pt;mso-border-shadow:yes'><b
+style='mso-bidi-font-weight:normal'><span style='font-size:12.0pt;line-height:
+114%;font-family:"Google Sans Text";mso-fareast-font-family:"Google Sans Text";
+mso-bidi-font-family:"Google Sans Text";color:#1B1C1D'>Table 2: The Semantic
+Shift of &quot;Free&quot; Across Digital Realms<o:p></o:p></span></b></p>
+
+<p class=MsoNormal style='line-height:114%;border:none;mso-padding-alt:31.0pt 31.0pt 31.0pt 31.0pt;
+mso-border-shadow:yes'><b style='mso-bidi-font-weight:normal'><span
+style='font-size:12.0pt;line-height:114%;font-family:"Google Sans Text";
+mso-fareast-font-family:"Google Sans Text";mso-bidi-font-family:"Google Sans Text";
+color:#1B1C1D'><o:p>&nbsp;</o:p></span></b></p>
+
+
+Digital Realm | Original/True   "Free" Archetype & Model | Corrupted   "Free" Example & Model | Specific Monetization   Tactic | User Intent Violation | Semantic   Transformation
+-- | -- | -- | -- | -- | --
+Tarot Readings | Tarotsmith.com:   Unobtrusive ads, no upselling.39 Focus on learning symbolism and genuine mystical exploration. | Kasamba /   free-tarot-reading.net: Freemium, per-minute charges after "free"   trial, paid AI apps.41 | Trialware, Per-minute   billing, Paid AI services. | Seeking genuine   guidance without cost or pressure. | "No cost, no   strings" → "Bait to extract payment later"
+Free Software | GNU.org, SourceForge   (historic): Libre software, community support, open source code.4 | Softonic /   Download.com: Adware, bundled software, spyware.47 | Adware bundling,   Deceptive installers. | Expecting functional   software without bloat, malware, or hidden programs. | "No cost, no   strings" → "Adware-infested trialware"
+Free Music | Jamendo, Internet   Archive, Netlabels: Creative Commons, commercial licensing, ad-free   listening.55 | Malware trap sites,   Paywalled streaming: Pop-ups, malware, subscription requirements.51 | Pop-up ads, Malware   distribution, Paywalls, Bait-and-switch. | Desiring accessible   music for personal enjoyment without interruption or risk. | "No cost, no   strings" → "Malware trap or paywall"
+Free Online Education | Khan Academy, MIT   OpenCourseWare: Non-profit, donations, openly accessible materials.71 | Coursera / Udemy:   Freemium, paid certifications, lead generation.75 | Lead generation, Paid   certifications, Upselling. | Aiming for free   knowledge and skill acquisition without financial obligation. | "No cost, no   strings" → "Lead generator for costly certifications"
+Free Ebooks | Project Gutenberg,   LibGen, ManyBooks: Public domain, volunteer-driven, gratis, libre.77 | Kindle spam,   Subscription traps, Fake download sites: AI filler, piracy, account hacking.83 | Subscription traps,   Piracy, Ad-stuffed content, Malware. | Looking for public   domain literature or genuinely free reads without hidden costs. | "No cost, no   strings" → "Subscription trap or fake download"
+Free Games | Newgrounds,   itch.io/free: Indie support, Flash game archives, optional donations.85 | Mobile App Stores:   In-app purchases, loot boxes, pay-to-win economies.89 | Microtransactions,   Loot boxes, Pay-to-win, Energy meters. | Wanting unencumbered   gameplay and entertainment without constant monetization pressure. | "No cost, no   strings" → "Predatory freemium skinnerbox"
+
+
+<p class=MsoNormal style='margin-bottom:12.0pt;line-height:114%;border:none;
+mso-padding-alt:31.0pt 31.0pt 31.0pt 31.0pt;mso-border-shadow:yes'><b
+style='mso-bidi-font-weight:normal'><span style='font-size:15.0pt;line-height:
+114%;font-family:"Google Sans";mso-fareast-font-family:"Google Sans";
+mso-bidi-font-family:"Google Sans";color:#1B1C1D'><o:p>&nbsp;</o:p></span></b></p>
+
+<h2 style='margin-top:0in;margin-right:0in;margin-bottom:6.0pt;margin-left:
+0in;line-height:114%'><span style='font-size:15.0pt;line-height:114%;
+font-family:"Google Sans";mso-fareast-font-family:"Google Sans";mso-bidi-font-family:
+"Google Sans";color:#1B1C1D'>4. Consequences and Ethical Considerations<o:p></o:p></span></h2>
+
+<p class=MsoNormal style='margin-bottom:12.0pt;line-height:114%;border:none;
+mso-padding-alt:31.0pt 31.0pt 31.0pt 31.0pt;mso-border-shadow:yes'><b
+style='mso-bidi-font-weight:normal'><span style='font-size:15.0pt;line-height:
+114%;font-family:"Google Sans";mso-fareast-font-family:"Google Sans";
+mso-bidi-font-family:"Google Sans";color:#1B1C1D'><o:p>&nbsp;</o:p></span></b></p>
+
+<p class=MsoNormal style='margin-bottom:12.0pt;line-height:114%;border:none;
+mso-padding-alt:31.0pt 31.0pt 31.0pt 31.0pt;mso-border-shadow:yes'><b
+style='mso-bidi-font-weight:normal'><span style='font-size:15.0pt;line-height:
+114%;font-family:"Google Sans";mso-fareast-font-family:"Google Sans";
+mso-bidi-font-family:"Google Sans";color:#1B1C1D'><o:p>&nbsp;</o:p></span></b></p>
+
+<h3 style='margin-top:0in;margin-right:0in;margin-bottom:6.0pt;margin-left:
+0in;line-height:114%'><span style='font-size:12.0pt;line-height:114%;
+font-family:"Google Sans";mso-fareast-font-family:"Google Sans";mso-bidi-font-family:
+"Google Sans";color:#1B1C1D'>4.1. Distortion of Public Understanding:
+Generosity, Information Access, and the Digital Commons<o:p></o:p></span></h3>
+
+<p class=MsoNormal style='margin-bottom:12.0pt;line-height:114%;border:none;
+mso-padding-alt:31.0pt 31.0pt 31.0pt 31.0pt;mso-border-shadow:yes'><b
+style='mso-bidi-font-weight:normal'><span style='font-size:12.0pt;line-height:
+114%;font-family:"Google Sans";mso-fareast-font-family:"Google Sans";
+mso-bidi-font-family:"Google Sans";color:#1B1C1D'><o:p>&nbsp;</o:p></span></b></p>
+
+<p class=MsoNormal style='margin-bottom:12.0pt;line-height:114%;border:none;
+mso-padding-alt:31.0pt 31.0pt 31.0pt 31.0pt;mso-border-shadow:yes'><span
+style='font-size:12.0pt;line-height:114%;font-family:"Google Sans Text";
+mso-fareast-font-family:"Google Sans Text";mso-bidi-font-family:"Google Sans Text";
+color:#1B1C1D'>The systematic perversion of &quot;free&quot; in the digital
+sphere fundamentally distorts public understanding of core societal concepts:
+generosity, open information access, and the very notion of a digital commons.
+When every &quot;free&quot; offering is revealed to be a veiled monetization
+attempt, the concept of genuine altruism or shared resources in the digital
+realm becomes suspect.<o:p></o:p></span></p>
+
+<p class=MsoNormal style='margin-bottom:12.0pt;line-height:114%;border:none;
+mso-padding-alt:31.0pt 31.0pt 31.0pt 31.0pt;mso-border-shadow:yes'><span
+style='font-size:12.0pt;line-height:114%;font-family:"Google Sans Text";
+mso-fareast-font-family:"Google Sans Text";mso-bidi-font-family:"Google Sans Text";
+color:#1B1C1D'>This continuous exposure to deceptive &quot;free&quot; content
+leads to a pervasive erosion of digital trust.</span><sup><span
+style='font-size:12.0pt;line-height:114%;font-family:"Google Sans Text";
+mso-fareast-font-family:"Google Sans Text";mso-bidi-font-family:"Google Sans Text";
+color:#575B5F'>24</span></sup><span style='font-size:12.0pt;line-height:114%;
+font-family:"Google Sans Text";mso-fareast-font-family:"Google Sans Text";
+mso-bidi-font-family:"Google Sans Text";color:#1B1C1D'> Users learn to approach
+anything labeled &quot;free&quot; with cynicism and suspicion, anticipating
+hidden costs, data extraction, or manipulative tactics.</span><sup><span
+style='font-size:12.0pt;line-height:114%;font-family:"Google Sans Text";
+mso-fareast-font-family:"Google Sans Text";mso-bidi-font-family:"Google Sans Text";
+color:#575B5F'>37</span></sup><span style='font-size:12.0pt;line-height:114%;
+font-family:"Google Sans Text";mso-fareast-font-family:"Google Sans Text";
+mso-bidi-font-family:"Google Sans Text";color:#1B1C1D'> This distrust extends
+beyond individual products to the platforms themselves, negatively impacting
+brand perception and willingness to engage with new digital offerings.</span><sup><span
+style='font-size:12.0pt;line-height:114%;font-family:"Google Sans Text";
+mso-fareast-font-family:"Google Sans Text";mso-bidi-font-family:"Google Sans Text";
+color:#575B5F'>24<o:p></o:p></span></sup></p>
+
+<p class=MsoNormal style='margin-bottom:12.0pt;line-height:114%;border:none;
+mso-padding-alt:31.0pt 31.0pt 31.0pt 31.0pt;mso-border-shadow:yes'><span
+style='font-size:12.0pt;line-height:114%;font-family:"Google Sans Text";
+mso-fareast-font-family:"Google Sans Text";mso-bidi-font-family:"Google Sans Text";
+color:#1B1C1D'>When users are repeatedly exposed to &quot;free&quot; content
+that is, in reality, a bait-and-switch or a hidden monetization funnel </span><sup><span
+style='font-size:12.0pt;line-height:114%;font-family:"Google Sans Text";
+mso-fareast-font-family:"Google Sans Text";mso-bidi-font-family:"Google Sans Text";
+color:#575B5F'>37</span></sup><span style='font-size:12.0pt;line-height:114%;
+font-family:"Google Sans Text";mso-fareast-font-family:"Google Sans Text";
+mso-bidi-font-family:"Google Sans Text";color:#1B1C1D'>, they are conditioned
+to expect and even accept deception as a standard operating procedure in the
+digital economy. This normalization of unethical business practices
+fundamentally alters consumer expectations and behavior. The consequence is not
+merely a loss of trust in specific websites or apps, but a pervasive cynicism
+about the internet as a source of genuine value without hidden costs or
+strings. This shift makes it increasingly difficult for truly free,
+non-commercial initiatives to gain traction or be perceived as credible,
+thereby stifling innovation in the digital commons.<o:p></o:p></span></p>
+
+<p class=MsoNormal style='margin-bottom:12.0pt;line-height:114%;border:none;
+mso-padding-alt:31.0pt 31.0pt 31.0pt 31.0pt;mso-border-shadow:yes'><span
+style='font-size:12.0pt;line-height:114%;font-family:"Google Sans Text";
+mso-fareast-font-family:"Google Sans Text";mso-bidi-font-family:"Google Sans Text";
+color:#1B1C1D'>The early internet fostered a strong ethos of sharing,
+collaboration, and open access, exemplified by movements like free software and
+initiatives like Project Gutenberg.</span><sup><span style='font-size:12.0pt;
+line-height:114%;font-family:"Google Sans Text";mso-fareast-font-family:"Google Sans Text";
+mso-bidi-font-family:"Google Sans Text";color:#575B5F'>4</span></sup><span
+style='font-size:12.0pt;line-height:114%;font-family:"Google Sans Text";
+mso-fareast-font-family:"Google Sans Text";mso-bidi-font-family:"Google Sans Text";
+color:#1B1C1D'> This collaborative spirit laid the groundwork for the concept
+of the &quot;digital commons&quot;—a shared pool of resources accessible to
+all. The systematic commercialization and perversion of &quot;free&quot;
+actively undermine this foundational principle. If every &quot;free&quot;
+offering is perceived as a potential monetization funnel, it discourages the
+creation, maintenance, and sharing of genuinely gratis resources, transforming
+the digital landscape from a collaborative, knowledge-sharing space into a
+predominantly transactional one. This has profound cultural implications for
+the future of information access, creativity, and community building online.<o:p></o:p></span></p>
+
+<p class=MsoNormal style='margin-bottom:12.0pt;line-height:114%;border:none;
+mso-padding-alt:31.0pt 31.0pt 31.0pt 31.0pt;mso-border-shadow:yes'><span
+style='font-size:12.0pt;line-height:114%;font-family:"Google Sans Text";
+mso-fareast-font-family:"Google Sans Text";mso-bidi-font-family:"Google Sans Text";
+color:#1B1C1D'><o:p>&nbsp;</o:p></span></p>
+
+<h3 style='margin-top:0in;margin-right:0in;margin-bottom:6.0pt;margin-left:
+0in;line-height:114%'><span style='font-size:12.0pt;line-height:114%;
+font-family:"Google Sans";mso-fareast-font-family:"Google Sans";mso-bidi-font-family:
+"Google Sans";color:#1B1C1D'>4.2. Cognitive, Cultural, and Economic Impact: The
+Erosion of Trust and Epistemic Violence<o:p></o:p></span></h3>
+
+<p class=MsoNormal style='margin-bottom:12.0pt;line-height:114%;border:none;
+mso-padding-alt:31.0pt 31.0pt 31.0pt 31.0pt;mso-border-shadow:yes'><b
+style='mso-bidi-font-weight:normal'><span style='font-size:12.0pt;line-height:
+114%;font-family:"Google Sans";mso-fareast-font-family:"Google Sans";
+mso-bidi-font-family:"Google Sans";color:#1B1C1D'><o:p>&nbsp;</o:p></span></b></p>
+
+<p class=MsoNormal style='margin-bottom:12.0pt;line-height:114%;border:none;
+mso-padding-alt:31.0pt 31.0pt 31.0pt 31.0pt;mso-border-shadow:yes'><b
+style='mso-bidi-font-weight:normal'><span style='font-size:12.0pt;line-height:
+114%;font-family:"Google Sans Text";mso-fareast-font-family:"Google Sans Text";
+mso-bidi-font-family:"Google Sans Text";color:#1B1C1D'>Cognitive Impact:</span></b><span
+style='font-size:12.0pt;line-height:114%;font-family:"Google Sans Text";
+mso-fareast-font-family:"Google Sans Text";mso-bidi-font-family:"Google Sans Text";
+color:#1B1C1D'> The repeated experience of bait-and-switch tactics and
+deceptive &quot;free&quot; offerings has significant cognitive effects on
+users. It can lead to cognitive dissonance, frustration, anger, and
+disappointment when expectations are unmet.</span><sup><span style='font-size:
+12.0pt;line-height:114%;font-family:"Google Sans Text";mso-fareast-font-family:
+"Google Sans Text";mso-bidi-font-family:"Google Sans Text";color:#575B5F'>37</span></sup><span
+style='font-size:12.0pt;line-height:114%;font-family:"Google Sans Text";
+mso-fareast-font-family:"Google Sans Text";mso-bidi-font-family:"Google Sans Text";
+color:#1B1C1D'> Users may develop a biased judgment of subsequent
+&quot;free&quot; products, evaluating them as less appealing or fair even if
+they hold genuine value.</span><sup><span style='font-size:12.0pt;line-height:
+114%;font-family:"Google Sans Text";mso-fareast-font-family:"Google Sans Text";
+mso-bidi-font-family:"Google Sans Text";color:#575B5F'>38</span></sup><span
+style='font-size:12.0pt;line-height:114%;font-family:"Google Sans Text";
+mso-fareast-font-family:"Google Sans Text";mso-bidi-font-family:"Google Sans Text";
+color:#1B1C1D'> This constant vigilance against deception leads to a lower
+overall satisfaction with digital experiences and a sense of being
+&quot;cheated, violated, or betrayed&quot;.</span><sup><span style='font-size:
+12.0pt;line-height:114%;font-family:"Google Sans Text";mso-fareast-font-family:
+"Google Sans Text";mso-bidi-font-family:"Google Sans Text";color:#575B5F'>38</span></sup><span
+style='font-size:12.0pt;line-height:114%;font-family:"Google Sans Text";
+mso-fareast-font-family:"Google Sans Text";mso-bidi-font-family:"Google Sans Text";
+color:#1B1C1D'> Google's algorithms are designed to prioritize
+&quot;helpful&quot; content </span><sup><span style='font-size:12.0pt;
+line-height:114%;font-family:"Google Sans Text";mso-fareast-font-family:"Google Sans Text";
+mso-bidi-font-family:"Google Sans Text";color:#575B5F'>20</span></sup><span
+style='font-size:12.0pt;line-height:114%;font-family:"Google Sans Text";
+mso-fareast-font-family:"Google Sans Text";mso-bidi-font-family:"Google Sans Text";
+color:#1B1C1D'> and aim to create a &quot;good UX&quot;.</span><sup><span
+style='font-size:12.0pt;line-height:114%;font-family:"Google Sans Text";
+mso-fareast-font-family:"Google Sans Text";mso-bidi-font-family:"Google Sans Text";
+color:#575B5F'>9</span></sup><span style='font-size:12.0pt;line-height:114%;
+font-family:"Google Sans Text";mso-fareast-font-family:"Google Sans Text";
+mso-bidi-font-family:"Google Sans Text";color:#1B1C1D'> However, by
+consistently prioritizing monetized &quot;free&quot; content—even if it is a
+freemium model or a bait-and-switch—the long-term outcome is a significant and
+measurable erosion of user trust.</span><sup><span style='font-size:12.0pt;
+line-height:114%;font-family:"Google Sans Text";mso-fareast-font-family:"Google Sans Text";
+mso-bidi-font-family:"Google Sans Text";color:#575B5F'>24<o:p></o:p></span></sup></p>
+
+<p class=MsoNormal style='margin-bottom:12.0pt;line-height:114%;border:none;
+mso-padding-alt:31.0pt 31.0pt 31.0pt 31.0pt;mso-border-shadow:yes'><b
+style='mso-bidi-font-weight:normal'><span style='font-size:12.0pt;line-height:
+114%;font-family:"Google Sans Text";mso-fareast-font-family:"Google Sans Text";
+mso-bidi-font-family:"Google Sans Text";color:#1B1C1D'>Cultural Impact:</span></b><span
+style='font-size:12.0pt;line-height:114%;font-family:"Google Sans Text";
+mso-fareast-font-family:"Google Sans Text";mso-bidi-font-family:"Google Sans Text";
+color:#1B1C1D'> The erosion of the true meaning of &quot;free&quot; profoundly
+impacts cultural values around generosity, accessibility, and shared resources.
+It replaces an ethos of open exchange with a transactional, consumerist
+mindset, where every interaction is viewed through the lens of potential
+monetization. The term &quot;free,&quot; once a positive and empowering
+descriptor, becomes associated with suspicion, manipulation, and hidden
+agendas, thereby corrupting the philosophical foundation of freedom and the
+commons.<o:p></o:p></span></p>
+
+<p class=MsoNormal style='margin-bottom:12.0pt;line-height:114%;border:none;
+mso-padding-alt:31.0pt 31.0pt 31.0pt 31.0pt;mso-border-shadow:yes'><b
+style='mso-bidi-font-weight:normal'><span style='font-size:12.0pt;line-height:
+114%;font-family:"Google Sans Text";mso-fareast-font-family:"Google Sans Text";
+mso-bidi-font-family:"Google Sans Text";color:#1B1C1D'>Economic Impact:</span></b><span
+style='font-size:12.0pt;line-height:114%;font-family:"Google Sans Text";
+mso-fareast-font-family:"Google Sans Text";mso-bidi-font-family:"Google Sans Text";
+color:#1B1C1D'> The deceptive use of &quot;free&quot; has tangible economic
+consequences. It contributes to the broader problem of online fraud, which
+costs billions annually through phishing schemes, identity theft, and
+fraudulent investment opportunities, with cyber-enabled fraud causing over
+$12.5 billion in reported losses in the United States alone in 2023.</span><sup><span
+style='font-size:12.0pt;line-height:114%;font-family:"Google Sans Text";
+mso-fareast-font-family:"Google Sans Text";mso-bidi-font-family:"Google Sans Text";
+color:#575B5F'>92</span></sup><span style='font-size:12.0pt;line-height:114%;
+font-family:"Google Sans Text";mso-fareast-font-family:"Google Sans Text";
+mso-bidi-font-family:"Google Sans Text";color:#1B1C1D'> Fake reviews, often
+linked to deceptive &quot;free&quot; offers, can influence e-commerce revenue
+and cause significant market losses; a 2021 study estimated fake reviews cost
+businesses $152 billion globally.</span><sup><span style='font-size:12.0pt;
+line-height:114%;font-family:"Google Sans Text";mso-fareast-font-family:"Google Sans Text";
+mso-bidi-font-family:"Google Sans Text";color:#575B5F'>93</span></sup><span
+style='font-size:12.0pt;line-height:114%;font-family:"Google Sans Text";
+mso-fareast-font-family:"Google Sans Text";mso-bidi-font-family:"Google Sans Text";
+color:#1B1C1D'> This pervasive deception reduces consumer confidence, distorts
+market efficiency, and increases operational costs for legitimate businesses.</span><sup><span
+style='font-size:12.0pt;line-height:114%;font-family:"Google Sans Text";
+mso-fareast-font-family:"Google Sans Text";mso-bidi-font-family:"Google Sans Text";
+color:#575B5F'>92</span></sup><span style='font-size:12.0pt;line-height:114%;
+font-family:"Google Sans Text";mso-fareast-font-family:"Google Sans Text";
+mso-bidi-font-family:"Google Sans Text";color:#1B1C1D'> The &quot;cost of
+inaction against disinformation is simply too high to afford&quot; </span><sup><span
+style='font-size:12.0pt;line-height:114%;font-family:"Google Sans Text";
+mso-fareast-font-family:"Google Sans Text";mso-bidi-font-family:"Google Sans Text";
+color:#575B5F'>93</span></sup><span style='font-size:12.0pt;line-height:114%;
+font-family:"Google Sans Text";mso-fareast-font-family:"Google Sans Text";
+mso-bidi-font-family:"Google Sans Text";color:#1B1C1D'>, impacting not just
+individual users but the entire digital economy.<o:p></o:p></span></p>
+
+<p class=MsoNormal style='margin-bottom:12.0pt;line-height:114%;border:none;
+mso-padding-alt:31.0pt 31.0pt 31.0pt 31.0pt;mso-border-shadow:yes'><b
+style='mso-bidi-font-weight:normal'><span style='font-size:12.0pt;line-height:
+114%;font-family:"Google Sans Text";mso-fareast-font-family:"Google Sans Text";
+mso-bidi-font-family:"Google Sans Text";color:#1B1C1D'>Epistemic Violence:</span></b><span
+style='font-size:12.0pt;line-height:114%;font-family:"Google Sans Text";
+mso-fareast-font-family:"Google Sans Text";mso-bidi-font-family:"Google Sans Text";
+color:#1B1C1D'> This transformation of language and meaning via algorithmic
+interpretation constitutes a form of &quot;epistemic violence.&quot; It is a
+systematic distortion of knowledge and understanding, where the very tools
+designed to facilitate information access (search engines, LLMs) actively
+misrepresent fundamental concepts. By consistently prioritizing monetized,
+deceptive &quot;free&quot; content, these algorithms impose a corrupted reality
+on users, shaping their understanding of what &quot;free&quot; means and
+eroding their ability to discern genuine value from commercial bait. This is
+reinforced by LLMs that learn and perpetuate these biases from their training
+data.</span><sup><span style='font-size:12.0pt;line-height:114%;font-family:
+"Google Sans Text";mso-fareast-font-family:"Google Sans Text";mso-bidi-font-family:
+"Google Sans Text";color:#575B5F'>14<o:p></o:p></span></sup></p>
+
+<p class=MsoNormal style='margin-bottom:12.0pt;line-height:114%;border:none;
+mso-padding-alt:31.0pt 31.0pt 31.0pt 31.0pt;mso-border-shadow:yes'><sup><span
+style='font-size:12.0pt;line-height:114%;font-family:"Google Sans Text";
+mso-fareast-font-family:"Google Sans Text";mso-bidi-font-family:"Google Sans Text";
+color:#575B5F'><o:p>&nbsp;</o:p></span></sup></p>
+
+<p class=MsoNormal style='margin-bottom:12.0pt;line-height:114%;border:none;
+mso-padding-alt:31.0pt 31.0pt 31.0pt 31.0pt;mso-border-shadow:yes'><b
+style='mso-bidi-font-weight:normal'><span style='font-size:12.0pt;line-height:
+114%;font-family:"Google Sans Text";mso-fareast-font-family:"Google Sans Text";
+mso-bidi-font-family:"Google Sans Text";color:#1B1C1D'>Table 3: Impact of
+Deceptive &quot;Free&quot; on User Trust and Engagement<o:p></o:p></span></b></p>
+
+<p class=MsoNormal style='line-height:114%;border:none;mso-padding-alt:31.0pt 31.0pt 31.0pt 31.0pt;
+mso-border-shadow:yes'><b style='mso-bidi-font-weight:normal'><span
+style='font-size:12.0pt;line-height:114%;font-family:"Google Sans Text";
+mso-fareast-font-family:"Google Sans Text";mso-bidi-font-family:"Google Sans Text";
+color:#1B1C1D'><o:p>&nbsp;</o:p></span></b></p>
+
+
+Metric/Concept | Impact of Deceptive   "Free" Content | Evidence/Consequence
+-- | -- | --
+User Trust | Direct erosion due to   unmet expectations and perceived deception. | - Suspected   AI-generated content reduces reader trust by nearly 50%.24   - Users feel   "cheated, violated, or betrayed".38   - Decreased   willingness to pay a premium for products advertised alongside perceived   AI-made content (14% decline).24   - Overall   "freefall in digital trust".68
+User Engagement (Quality) | Initial clicks may   occur, but subsequent engagement (dwell time, repeat visits) suffers due to   dissatisfaction. | - High bounce rates   and quick exits from pages that "missed the mark".36   - Users may leave   quickly or never return if content does not match intent.36   - Decreased overall   satisfaction with digital experiences.38
+Cognitive Bias | Users develop a biased   judgment, associating "free" with negative experiences. | - Perception of bait   product as more attractive, then biased judgment of switch product as less   appealing.38   - Experience of   frustration, anger, disappointment, cognitive dissonance.37   - Distorted memory of   the bait product.37
+Brand Perception | Negative associations   transfer from deceptive content to advertised brands and platforms. | - Advertisements rated   less premium, inspiring, relatable, and trustworthy when content is suspected   AI-generated.24   - Damage to company   reputation and loss of sales.38
+Information Access | Legitimate, truly free   resources are obscured, leading to reduced access to public goods. | - Disappearance of   actual public domain resources from front-page results. - Users are funneled   to paywalled or deceptive alternatives.
+Economic Cost | Direct financial   losses from fraud, increased operational costs, and reduced consumer   confidence. | - Online fraud costs   over $12.5 billion in reported losses in the US in 2023.92   - Fake reviews cost   businesses $152 billion globally.93   - Overall financial   toll of disinformation estimated at $78 billion per year globally.93
+
+
+
+<p class=MsoNormal style='margin-bottom:12.0pt;line-height:114%;border:none;
+mso-padding-alt:31.0pt 31.0pt 31.0pt 31.0pt;mso-border-shadow:yes'><b
+style='mso-bidi-font-weight:normal'><span style='font-size:15.0pt;line-height:
+114%;font-family:"Google Sans";mso-fareast-font-family:"Google Sans";
+mso-bidi-font-family:"Google Sans";color:#1B1C1D'><o:p>&nbsp;</o:p></span></b></p>
 
 <h2 style='margin-top:0in;margin-right:0in;margin-bottom:6.0pt;margin-left:
 0in;line-height:114%'><span style='font-size:15.0pt;line-height:114%;
@@ -2058,6 +2256,18 @@ color:#1B1C1D'><o:p>&nbsp;</o:p></span></p>
 
 ![The Death of Free](https://tarotsmith.com/images/death-of-free.jpg)
 
+
+<p class=MsoNormal style='margin-bottom:12.0pt;line-height:114%;border:none;
+mso-padding-alt:31.0pt 31.0pt 31.0pt 31.0pt;mso-border-shadow:yes'><span
+style='font-size:12.0pt;line-height:114%;font-family:"Google Sans Text";
+mso-fareast-font-family:"Google Sans Text";mso-bidi-font-family:"Google Sans Text";
+color:#1B1C1D'><o:p>&nbsp;</o:p></span></p>
+
+<p class=MsoNormal style='margin-bottom:12.0pt;line-height:114%;border:none;
+mso-padding-alt:31.0pt 31.0pt 31.0pt 31.0pt;mso-border-shadow:yes'><b
+style='mso-bidi-font-weight:normal'><span style='font-size:15.0pt;line-height:
+114%;font-family:"Google Sans";mso-fareast-font-family:"Google Sans";
+mso-bidi-font-family:"Google Sans";color:#1B1C1D'><o:p>&nbsp;</o:p></span></b></p>
 <h2 style='margin-top:0in;margin-right:0in;margin-bottom:6.0pt;margin-left:
 0in;line-height:114%'><span style='font-size:15.0pt;line-height:114%;
 font-family:"Google Sans";mso-fareast-font-family:"Google Sans";mso-bidi-font-family:
@@ -2128,8 +2338,14 @@ restoring integrity to the term &quot;free&quot; can we hope to rebuild trust,
 foster a truly open digital commons, and ensure that the digital future aligns
 with the foundational principles of liberty and generosity.<o:p></o:p></span></p>
 
-<h4 style='margin-top:0in'><span style='font-family:"Google Sans";mso-fareast-font-family:
-"Google Sans";mso-bidi-font-family:"Google Sans"'>Works cited<o:p></o:p></span></h4>
+<p class=MsoNormal style='margin-bottom:12.0pt;line-height:114%;border:none;
+mso-padding-alt:31.0pt 31.0pt 31.0pt 31.0pt;mso-border-shadow:yes'><span
+style='font-size:12.0pt;line-height:114%;font-family:"Google Sans Text";
+mso-fareast-font-family:"Google Sans Text";mso-bidi-font-family:"Google Sans Text";
+color:#1B1C1D'><o:p>&nbsp;</o:p></span></p>
+
+<h3 style='margin-top:0in'><span style='font-family:"Google Sans";mso-fareast-font-family:
+"Google Sans";mso-bidi-font-family:"Google Sans"'>Works cited<o:p></o:p></span></h3>
 
 <p class=MsoNormal style='margin-left:30.0pt;text-indent:-.25in;mso-list:l0 level1 lfo1;
 border:none;mso-padding-alt:31.0pt 31.0pt 31.0pt 31.0pt;mso-border-shadow:yes'><![if !supportLists]><span
